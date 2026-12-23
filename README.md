@@ -1,20 +1,29 @@
 <div align="center">
-  <img src="public/emblem.svg" alt="" width="54" />
-  <h1>Yingge Studio · 英歌习舞堂</h1>
-  <p><strong>Follow Xiaobang the penguin. Count eight beats with the lion cub.</strong></p>
-  <p>English · <a href="README.zh-CN.md">简体中文</a> · <a href="#quick-start">Quick start</a> · <a href="docs/controls.md">Control guide</a> · <a href="docs/engineering.md">How scoring works</a></p>
-  <p><a href="docs/eight-beats.md"><strong>Try eight beats on GitHub</strong></a> &nbsp; · &nbsp; <a href="https://github.com/hanhan1118/yingge-studio/releases/latest/download/yingge-studio-offline.zip"><strong>↓ Download offline app</strong></a> &nbsp; · &nbsp; <a href="https://github.com/hanhan1118/yingge-studio/releases/tag/v1.1.0">Release notes · v1.1.0</a></p>
+  <a href="https://hanhan1118.github.io/yingge-studio/"><img src="docs/yingge-studio.jpg" width="100%" alt="Yingge Studio · 英歌习舞堂" /></a>
+  <p><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="docs/controls.md">Controls</a> · <a href="docs/engineering.md">Scoring</a> · <a href="https://github.com/hanhan1118/yingge-studio/releases/tag/v1.1.0">v1.1.0</a></p>
 </div>
 
-![Yingge Studio showing Xiaobang the penguin and a synthetic learner, then a one-beat offset and a reference skeleton](docs/demo.gif)
+<a href="https://hanhan1118.github.io/yingge-studio/#practice/swing"><img align="right" width="123" height="123" src="docs/trial-qr.png" alt="Scan to sign in and practice the alternating arm swing" /></a>
 
-Watch Xiaobang’s wrists as the arms open. The little lion nods on each beat. The synthetic learner on the right starts in sync. Halfway through, the learner slips one beat out of sync. The gold guide shows the difference.
+**Learn Chaoshan Yingge dance** with a 3D coach. Try six lessons with on-device feedback on 12 joints, or follow the sample without a camera.
 
-**Six original lessons · 12 tracked joints · On-device pose estimation**
+**[Online practice](https://hanhan1118.github.io/yingge-studio/)** · Scan or click to sign in with a trial card.<br>[hanhan1118.github.io/yingge-studio/](https://hanhan1118.github.io/yingge-studio/)
 
-Try the [eight-beat picture lesson](docs/eight-beats.md) here without installing anything. Choose the next pose, then compare the two wrist positions. The full app has a [Chinese interface with an English control guide](docs/controls.md).
+**No account needed** · [Try eight beats](docs/eight-beats.md) · [Download offline](https://github.com/hanhan1118/yingge-studio/releases/latest/download/yingge-studio-offline.zip) · [Run from source](#run-from-source)
+
+## What does one beat late look like?
+
+Watch the wrists on the right. At first the green joints move with Xiaobang. When the synthetic learner falls one beat behind, the gold guide opens its arms while the learner’s hands are still together.
+
+![Xiaobang opens both arms. The synthetic learner falls one beat behind the gold wrist guides.](docs/demo.gif)
 
 ## Quick start
+
+### Online trial
+
+[Open the studio](https://hanhan1118.github.io/yingge-studio/) and sign in with your trial card. The QR code opens lesson two, **左右摆槌** (alternating arm swings). The interface is in Chinese. See the [bilingual control guide](docs/controls.md) for translations. A session lasts four hours. Sign out at the top right on shared devices. Keep your card and password out of public issues.
+
+[Full-size QR code](docs/trial-qr.png) · [One-page guide in Chinese](docs/trial-guide.pdf) · [Share image](docs/social-preview.jpg)
 
 ### Run the offline app
 
@@ -30,12 +39,14 @@ Keep the terminal open. If you downloaded a source archive instead, follow the d
 
 ### Try the one-beat experiment
 
+Choose lesson one, **马步架槌**, in **课程库** to reproduce the animation above.
+
 1. Click **用样例体验** (try sample). Wait for the green skeleton to appear.
 2. Turn on **叠加参考骨架** (overlapping circles) to see the target in gold.
 3. Click **试试错开一拍** (shift by a beat). Compare the hands as the arms open, then click **恢复同步** to reset.
 4. To try it yourself, exit the sample and click **开启摄像头**. Face the screen with your full body visible. Practice empty-handed in a clear space and stop if uncomfortable.
 
-For offline practice from the built app, choose **练习设置 → 提前下载**. Allow about 100 MB of free space. External programs still require a connection.
+In the locally built app, choose **练习设置 → 提前下载**. Allow about 100 MB of free space. External programs still require a connection.
 
 ### Run from source
 
@@ -54,16 +65,16 @@ Open the URL printed by Vite, usually [localhost:5173](http://localhost:5173). F
 
 Yingge is a collective folk dance from eastern Guangdong, China. These solo exercises introduce timing and coordination. The **传承馆** tab links to named practitioners, heritage records and broadcasts where you can see the wider tradition. The exercises were authored for this app and have no implied endorsement by a practitioner or lineage.
 
-| Lesson     | Focus                                    | Beats × rounds | BPM |
-| ---------- | ---------------------------------------- | -------------: | --: |
-| 马步架槌   | Find a stable stance and raise the hands |          8 × 4 |  72 |
-| 左右摆槌   | Alternate the leading arm                |          8 × 4 |  76 |
-| 双槌开合   | Coordinate both arms                     |          8 × 4 |  76 |
-| 左右移重   | Shift weight from side to side           |          8 × 4 |  68 |
-| 交替点步   | Tap and return on the beat               |          8 × 4 |  72 |
-| 英歌小连段 | Connect the five patterns                |         24 × 2 |  84 |
+| Lesson                                                                  | Focus                                    | Beats × rounds | BPM |
+| ----------------------------------------------------------------------- | ---------------------------------------- | -------------: | --: |
+| [马步架槌](https://hanhan1118.github.io/yingge-studio/#practice/base)   | Find a stable stance and raise the hands |          8 × 4 |  72 |
+| [左右摆槌](https://hanhan1118.github.io/yingge-studio/#practice/swing)  | Alternate the leading arm                |          8 × 4 |  76 |
+| [双槌开合](https://hanhan1118.github.io/yingge-studio/#practice/join)   | Coordinate both arms                     |          8 × 4 |  76 |
+| [左右移重](https://hanhan1118.github.io/yingge-studio/#practice/weight) | Shift weight from side to side           |          8 × 4 |  68 |
+| [交替点步](https://hanhan1118.github.io/yingge-studio/#practice/touch)  | Tap and return on the beat               |          8 × 4 |  72 |
+| [英歌小连段](https://hanhan1118.github.io/yingge-studio/#practice/flow) | Connect the five patterns                |         24 × 2 |  84 |
 
-Use **课程库** to switch lessons. Slow the demo to half speed, step through a beat, rotate the character, or repeat a two-beat segment. **定格练习** waits while you match and briefly hold a pose. You can skip any hold.
+Lesson links open the online trial and require sign-in. In the offline app, use **课程库** to switch lessons. Slow the demo to half speed, step through a beat, rotate the character, or repeat a two-beat segment. **定格练习** waits while you match and briefly hold a pose. You can skip any hold.
 
 ## What stays on your device
 
@@ -90,6 +101,17 @@ For browser tests, build first and run `npx playwright install chromium` or set 
 Start with [lesson definitions](src/motion/lessons.ts), [pose comparison](src/motion/compare.ts) or the [source catalogue](src/heritage/origins.ts). Contributions that improve accessibility, test coverage or cultural sourcing are welcome. Please use the synthetic sample when reporting a bug.
 
 [Report a bug](https://github.com/hanhan1118/yingge-studio/issues/new?template=bug.yml) · [Suggest a source correction](https://github.com/hanhan1118/yingge-studio/issues/new?template=source.yml) · [Contribution guide](CONTRIBUTING.md)
+
+<details>
+<summary>Explore related projects by GitHub topic</summary>
+
+- **Dance and culture** · [yingge](https://github.com/topics/yingge) · [dance](https://github.com/topics/dance) · [cultural-heritage](https://github.com/topics/cultural-heritage) · [education](https://github.com/topics/education)
+- **Pose tracking** · [pose-estimation](https://github.com/topics/pose-estimation) · [mediapipe](https://github.com/topics/mediapipe) · [computer-vision](https://github.com/topics/computer-vision) · [webassembly](https://github.com/topics/webassembly)
+- **Web and 3D** · [threejs](https://github.com/topics/threejs) · [react](https://github.com/topics/react) · [typescript](https://github.com/topics/typescript) · [offline-first](https://github.com/topics/offline-first)
+
+</details>
+
+If this helped you find the beat, use **Star** at the top of the page to save the project.
 
 ## License
 

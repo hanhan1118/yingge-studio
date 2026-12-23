@@ -1,20 +1,29 @@
 <div align="center">
-  <img src="public/emblem.svg" alt="" width="54" />
-  <h1>英歌习舞堂 · Yingge Studio</h1>
-  <p><strong>跟着企鹅“小棒”和小狮子学八拍。错开一拍，看看双手差在哪里。</strong></p>
-  <p><a href="README.md">English</a> · 简体中文 · <a href="#快速上手">快速上手</a> · <a href="docs/controls.md">操作指南</a> · <a href="docs/engineering.md">识别与评分</a></p>
-  <p><a href="docs/eight-beats.md"><strong>免安装体验八拍</strong></a> &nbsp; · &nbsp; <a href="https://github.com/hanhan1118/yingge-studio/releases/latest/download/yingge-studio-offline.zip"><strong>↓ 下载离线运行包</strong></a> &nbsp; · &nbsp; <a href="https://github.com/hanhan1118/yingge-studio/releases/tag/v1.1.0">版本说明 · v1.1.0</a></p>
+  <a href="https://hanhan1118.github.io/yingge-studio/"><img src="docs/yingge-studio.jpg" width="100%" alt="英歌习舞堂 · Yingge Studio" /></a>
+  <p><a href="README.md">English</a> · <strong>简体中文</strong> · <a href="docs/controls.md">操作指南</a> · <a href="docs/engineering.md">识别原理</a> · <a href="https://github.com/hanhan1118/yingge-studio/releases/tag/v1.1.0">v1.1.0</a></p>
 </div>
 
-![小棒与合成练习者同步练习，切换错拍后金色参考骨架与绿色关节点分离](docs/demo.gif)
+<a href="https://hanhan1118.github.io/yingge-studio/#practice/swing"><img align="right" width="123" height="123" src="docs/trial-qr.png" alt="扫码登录，进入左右摆槌课程" /></a>
 
-观察展臂时的手腕。左边的小棒带你练动作，小狮子点头提示节拍。右边是合成练习者。前半段两边同步，后半段错开一拍，金色参考线就能显出动作的差异。
+**跟小棒学潮汕英歌舞**，看小狮子点头数拍。六节课都能先用样例体验。开启摄像头后，浏览器在本机比对 12 个关节。
 
-**六节原创练习 · 十二个身体关节 · 浏览器本机识别**
+**[在线跟练](https://hanhan1118.github.io/yingge-studio/)**　扫码或点击网址，凭试用卡登录。<br>[hanhan1118.github.io/yingge-studio/](https://hanhan1118.github.io/yingge-studio/)
 
-直接在 GitHub 上打开[八拍图解](docs/eight-beats.md)，猜猜下一拍的动作，再对照两张骨架图找出差异。无需安装、登录或开启摄像头。
+**无需账号**　[看八拍图解](docs/eight-beats.md) · [下载离线版](https://github.com/hanhan1118/yingge-studio/releases/latest/download/yingge-studio-offline.zip) · [运行源码](#从源码运行)
+
+## 看得见的错拍
+
+看右侧练习者的手腕。前半段，绿色关节跟着小棒同步移动。后半段，练习者慢了一拍，金色参考线已经展开，双手还停在身前。
+
+![小棒展臂时，合成练习者慢了一拍，手腕与金色参考线分离](docs/demo.gif)
 
 ## 快速上手
+
+### 在线试用
+
+[打开跟练室](https://hanhan1118.github.io/yingge-studio/)，使用试用卡登录。二维码直达第二课《左右摆槌》。每次登录有效 4 小时，结束后请点击右上角的退出按钮。请勿在 Issue 中发布登录卡或密码。
+
+[放大二维码](docs/trial-qr.png) · [一页试用指南](docs/trial-guide.pdf) · [分享海报](docs/social-preview.jpg)
 
 ### 直接运行离线版
 
@@ -30,12 +39,14 @@
 
 ### 试试错开一拍
 
+在 **课程库** 选择第一课《马步架槌》，按下面的步骤复现动图。
+
 1. 点击 **用样例体验**，等绿色骨架出现。
 2. 点击双圆图标 **叠加参考骨架**，观察金色参考线。
 3. 点击 **试试错开一拍**，在展臂时比较手腕的位置，再点 **恢复同步**。
 4. 想自己试跳时，退出样例，点击 **开启摄像头**。正面全身入镜，清空周围障碍，空手小幅练习。感到不适请立即停止。
 
-在构建版的 **练习设置** 里选择 **提前下载**，即可缓存应用、课程与模型。建议预留约 100 MB 空间。外站节目仍需联网观看。
+在本地离线版的 **练习设置** 里选择 **提前下载**，即可缓存应用、课程与模型。建议预留约 100 MB 空间。外站节目仍需联网观看。
 
 ### 从源码运行
 
@@ -54,16 +65,16 @@ npm run dev
 
 英歌舞是广东潮汕等地的民间集体舞。这里先用单人练习感受节拍与协调，再从 **传承馆** 进入非遗名录、具名传承人资料和节目原站，了解队伍、阵式和传习环境。六课均为项目独立编排，未复刻传承人表演，也没有获得特定流派或传承人背书。
 
-| 课程       | 练习重点           | 拍数 × 轮数 | 每分钟拍数 |
-| ---------- | ------------------ | ----------: | ---------: |
-| 马步架槌   | 站稳下盘，双手起势 |       8 × 4 |         72 |
-| 左右摆槌   | 轮换领拍手臂       |       8 × 4 |         76 |
-| 双槌开合   | 双臂协调开合       |       8 × 4 |         76 |
-| 左右移重   | 左右转移重心       |       8 × 4 |         68 |
-| 交替点步   | 点步与回收         |       8 × 4 |         72 |
-| 英歌小连段 | 连贯完成前五课动作 |      24 × 2 |         84 |
+| 课程                                                                    | 练习重点           | 拍数 × 轮数 | 每分钟拍数 |
+| ----------------------------------------------------------------------- | ------------------ | ----------: | ---------: |
+| [马步架槌](https://hanhan1118.github.io/yingge-studio/#practice/base)   | 站稳下盘，双手起势 |       8 × 4 |         72 |
+| [左右摆槌](https://hanhan1118.github.io/yingge-studio/#practice/swing)  | 轮换领拍手臂       |       8 × 4 |         76 |
+| [双槌开合](https://hanhan1118.github.io/yingge-studio/#practice/join)   | 双臂协调开合       |       8 × 4 |         76 |
+| [左右移重](https://hanhan1118.github.io/yingge-studio/#practice/weight) | 左右转移重心       |       8 × 4 |         68 |
+| [交替点步](https://hanhan1118.github.io/yingge-studio/#practice/touch)  | 点步与回收         |       8 × 4 |         72 |
+| [英歌小连段](https://hanhan1118.github.io/yingge-studio/#practice/flow) | 连贯完成前五课动作 |      24 × 2 |         84 |
 
-在 **课程库** 切换课程，支持半速播放、逐拍查看、旋转角色和双拍循环。选择 **定格练习** 后，接近参考姿态并短暂保持即可继续。任何一拍都可以跳过。
+点击表中的课名可直达在线课程，需试用账号。也可以在离线版的 **课程库** 切换课程。练习时支持半速播放、逐拍查看、旋转角色和双拍循环。选择 **定格练习** 后，接近参考姿态并短暂保持即可继续。任何一拍都可以跳过。
 
 ## 隐私与使用边界
 
@@ -90,6 +101,17 @@ npm run dev
 从[课程定义](src/motion/lessons.ts)、[姿态比较](src/motion/compare.ts)或[传承资料来源](src/heritage/origins.ts)开始阅读。欢迎补充无障碍体验、测试用例和可靠出处。请用内置样例复现问题，避免公开个人影像。
 
 [反馈问题](https://github.com/hanhan1118/yingge-studio/issues/new?template=bug.yml) · [补充传承资料](https://github.com/hanhan1118/yingge-studio/issues/new?template=source.yml) · [贡献说明](CONTRIBUTING.md)
+
+<details>
+<summary>按主题探索 GitHub 上的相关项目</summary>
+
+- **舞蹈与文化** · [yingge](https://github.com/topics/yingge) · [dance](https://github.com/topics/dance) · [cultural-heritage](https://github.com/topics/cultural-heritage) · [education](https://github.com/topics/education)
+- **动作识别** · [pose-estimation](https://github.com/topics/pose-estimation) · [mediapipe](https://github.com/topics/mediapipe) · [computer-vision](https://github.com/topics/computer-vision) · [webassembly](https://github.com/topics/webassembly)
+- **网页与三维交互** · [threejs](https://github.com/topics/threejs) · [react](https://github.com/topics/react) · [typescript](https://github.com/topics/typescript) · [offline-first](https://github.com/topics/offline-first)
+
+</details>
+
+如果小棒帮你跟上了节拍，欢迎在页面顶部点 **Star** 收藏项目。
 
 ## 许可
 

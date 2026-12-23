@@ -40,8 +40,27 @@
     "@playwright/test": "1.66.1"
   },
   "license": "MIT",
-  "description": "Browser-based Yingge dance practice with Xiaobang, a lion cub beat guide and on-device pose estimation",
+  "description": "Learn Chaoshan Yingge dance with a 3D coach and real-time, on-device pose feedback. Six lessons, a camera-free demo and an offline app. 英歌习舞堂 · 潮汕英歌舞互动跟练",
   "engines": {
     "node": ">=22.18.0"
+  },
+  "homepage": "https://hanhan1118.github.io/yingge-studio/",
+  "keywords": [
+    "yingge",
+    "dance",
+    "pose-estimation",
+    "mediapipe",
+    "threejs",
+    "react",
+    "typescript",
+    "computer-vision",
+    "webassembly",
+    "cultural-heritage",
+    "offline-first",
+    "education"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hanhan1118/yingge-studio.git"
   }
 }

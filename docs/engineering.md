@@ -86,3 +86,9 @@ The front view reads 16 poses per beat from the same Three.js rig as the interac
 The committed WebPs are ready to use. To rebuild them after editing the rig, run `npx playwright install chromium` and `npm run art` from the repository root. Use a CJK font such as Noto Serif CJK SC for the crown and name tag. To rebuild one set, run `npm run art -- lion`, `npm run art -- still` or `npm run art -- atlas`.
 
 正面示范每拍使用 16 帧，小狮子与小棒共用课程时钟。暂停、拖动和变速时，两者保持同步。切换三维旋转或人体骨架时，小狮子隐藏。开启系统“减少动态效果”后，小狮子保持静止。动作比较使用人体关节点。修改模型后可用 `npm run art` 重新生成素材，普通运行无需重新渲染。
+
+## Hosted trial · 在线试用
+
+[The hosted trial](https://hanhan1118.github.io/yingge-studio/) runs at the project path `/yingge-studio/`. It uses a separate GitHub Pages deployment on `gh-pages`. Its service worker serves encrypted lesson assets after a successful local sign-in. The QR code opens `#practice/swing` and carries no credentials. A session lasts four hours. The [offline release](https://github.com/hanhan1118/yingge-studio/releases/latest) runs without a trial account.
+
+[在线试用](https://hanhan1118.github.io/yingge-studio/)由 `gh-pages` 分支单独发布。登录后浏览器在本机解密课程，每次会话有效 4 小时。二维码只包含《左右摆槌》的入口。公开源码与离线版可免登录运行。请勿在仓库内提交试用卡、密码或个人练习数据。

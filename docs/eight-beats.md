@@ -2,7 +2,7 @@
 
 # Try the first eight beats · 八拍初体验
 
-[English](../README.md) · [中文](../README.zh-CN.md) · [Get the offline app · 下载离线版](https://github.com/hanhan1118/yingge-studio/releases/tag/v1.1.0)
+[English](../README.md) · [中文](../README.zh-CN.md) · [Trial login · 在线跟练](https://hanhan1118.github.io/yingge-studio/#practice/base) · [Get the offline app · 下载离线版](https://github.com/hanhan1118/yingge-studio/releases/tag/v1.1.0)
 
 **No install, camera or sign-in needed.** Follow Xiaobang from left to right. Count out loud at a comfortable pace. Keep your hands empty, give yourself room and stop if anything hurts.
 
