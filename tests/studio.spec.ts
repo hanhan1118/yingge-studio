@@ -1,0 +1,102 @@
+import { expect, test } from '@playwright/test'
+import { courses } from '../src/motion/lessons'
+
+declare global {
+  interface Window {
+    cameraCalls: MediaStreamConstraints[]
+    streams: MediaStream[]
+  }
+}
+
+test.beforeEach(async ({ page }) => {
+  await page.addInitScript(() => {
+    window.cameraCalls = []
+    window.streams = []
+    const media = navigator.mediaDevices
+    const get = media.getUserMedia.bind(media)
+    media.getUserMedia = async (constraints = {}) => {
+      window.cameraCalls.push(constraints)
+      const stream = await get(constraints)
+      window.streams.push(stream)
+      return stream
+    }
+  })
+})
+
+test('all lesson links open on mobile without requesting camera access', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 })
+  for (const course of courses) {
+    await page.goto('/#practice/' + course.id)
+    await expect(page.locator('.lesson-title')).toContainText(course.name)
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390)
+    expect(await page.evaluate(() => window.cameraCalls.length)).toBe(0)
+  }
+})
+
+test('sample shows 12 joints and a phase control without uploads or camera access', async ({
+  page,
+  baseURL,
+}) => {
+  const unexpected: string[] = []
+  page.on('request', (r) => {
+    const u = new URL(r.url())
+    if (
+      !['blob:', 'data:'].includes(u.protocol) &&
+      (u.origin !== new URL(baseURL!).origin || r.method() !== 'GET')
+    )
+      unexpected.push(r.url())
+  })
+  await page.goto('/')
+  await page.locator('.try').click()
+  await expect(page.locator('.camera-main .bones circle')).toHaveCount(12)
+  await expect(page.locator('.camera-panel .stat-tag')).toBeVisible()
+  await page.locator('.delay-button').click()
+  await expect(page.locator('.sample-warning')).toContainText('错拍样例')
+  await page.getByLabel('退出样例').click()
+  expect(await page.evaluate(() => window.cameraCalls)).toEqual([])
+  expect(
+    await page.evaluate(() => Object.keys(localStorage).filter((k) => k.endsWith('scores'))),
+  ).toEqual([])
+  expect(unexpected).toEqual([])
+})
+
+test('the simulated camera opens without audio and its tracks stop on close', async ({ page }) => {
+  await page.goto('/')
+  expect(await page.evaluate(() => window.cameraCalls)).toEqual([])
+  await page.locator('.open-camera').click()
+  await expect
+    .poll(() => page.evaluate(() => window.streams[0]?.getVideoTracks()[0]?.readyState))
+    .toBe('live')
+  expect(await page.evaluate(() => window.cameraCalls.map((c) => c.audio))).toEqual([false])
+  await page.getByLabel('关闭摄像头').click()
+  await expect
+    .poll(() =>
+      page.evaluate(() =>
+        window.streams.every((s) => s.getTracks().every((t) => t.readyState === 'ended')),
+      ),
+    )
+    .toBe(true)
+})
+
+test('a downloaded production build can infer poses while offline', async ({ page, context }) => {
+  await page.goto('/')
+  await page.evaluate(async () => {
+    await navigator.serviceWorker.ready
+  })
+  await page.getByLabel('练习设置').click()
+  await page.locator('.offline button').click()
+  await expect(page.locator('.offline button')).toContainText('清理缓存', { timeout: 75_000 })
+  await context.setOffline(true)
+  await page.reload({ waitUntil: 'domcontentloaded' })
+  await page.locator('.try').click()
+  await expect(page.locator('.camera-main .bones circle')).toHaveCount(12)
+  expect(await page.evaluate(() => window.cameraCalls)).toEqual([])
+})
+
+test('static server supports video seeking and rejects data submissions', async ({ request }) => {
+  const part = await request.get('/practice.mp4', { headers: { Range: 'bytes=2-13' } })
+  expect(part.status()).toBe(206)
+  expect((await part.body()).length).toBe(12)
+  expect((await request.post('/')).status()).toBe(405)
+  expect((await request.get('/package.json')).status()).toBe(404)
+})

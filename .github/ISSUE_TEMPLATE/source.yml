@@ -1,0 +1,15 @@
+name: Heritage source · 资料纠错
+description: Suggest a correction with a public reference · 提供公开出处与更正建议
+body:
+  - type: textarea
+    id: change
+    attributes:
+      label: Entry, local context and suggested wording · 条目、地域背景和建议表述
+    validations:
+      required: true
+  - type: textarea
+    id: citation
+    attributes:
+      label: Public reference, page or timestamp · 公开出处、页码或时间点
+    validations:
+      required: true

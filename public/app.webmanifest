@@ -1,0 +1,36 @@
+{
+  "name": "英歌习舞堂",
+  "short_name": "英歌堂",
+  "description": "原创英歌启蒙与本机动作跟练",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/",
+  "background_color": "#faf8f3",
+  "theme_color": "#fffdf8",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-safe.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/emblem.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
