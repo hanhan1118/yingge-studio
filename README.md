@@ -3,7 +3,7 @@
   <h1>Yingge Studio · 英歌习舞堂</h1>
   <p><strong>Practice Yingge dance with a 3D tiger. See what changes when you move one beat late.</strong></p>
   <p>English · <a href="README.zh-CN.md">简体中文</a> · <a href="#quick-start">Quick start</a> · <a href="docs/controls.md">Control guide</a> · <a href="docs/engineering.md">How scoring works</a></p>
-  <p><a href="https://github.com/hanhan1118/yingge-studio/releases/download/v1.0.0/yingge-studio-offline.zip"><strong>↓ Download offline app · 59.5 MiB</strong></a> &nbsp; · &nbsp; <a href="https://github.com/hanhan1118/yingge-studio/releases/tag/v1.0.0">Release notes · v1.0.0</a></p>
+  <p><a href="docs/eight-beats.md"><strong>Try eight beats on GitHub</strong></a> &nbsp; · &nbsp; <a href="https://github.com/hanhan1118/yingge-studio/releases/download/v1.0.0/yingge-studio-offline.zip"><strong>↓ Download offline app · 59.5 MiB</strong></a> &nbsp; · &nbsp; <a href="https://github.com/hanhan1118/yingge-studio/releases/tag/v1.0.0">Release notes · v1.0.0</a></p>
 </div>
 
 ![Yingge Studio showing the tiger and a synthetic learner, then a one-beat offset and a reference skeleton](docs/demo.gif)
@@ -12,7 +12,7 @@ Watch the wrists as the arms open. The tiger and the synthetic learner follow th
 
 **Six original lessons · 12 tracked joints · On-device pose estimation**
 
-Try the sample without a camera, sign-in or API key. The interface is in Simplified Chinese. [See the English control guide](docs/controls.md).
+Try the [eight-beat picture lesson](docs/eight-beats.md) here without installing anything. Choose the next pose, then compare the two wrist positions. The full app has a [Chinese interface with an English control guide](docs/controls.md).
 
 ## Quick start
 

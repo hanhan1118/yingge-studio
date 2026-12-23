@@ -3,7 +3,7 @@
   <h1>英歌习舞堂 · Yingge Studio</h1>
   <p><strong>跟着英歌虎“阿槌”学八拍。错开一拍，看看双手差在哪里。</strong></p>
   <p><a href="README.md">English</a> · 简体中文 · <a href="#快速上手">快速上手</a> · <a href="docs/controls.md">操作指南</a> · <a href="docs/engineering.md">识别与评分</a></p>
-  <p><a href="https://github.com/hanhan1118/yingge-studio/releases/download/v1.0.0/yingge-studio-offline.zip"><strong>↓ 下载离线运行包 · 59.5 MiB</strong></a> &nbsp; · &nbsp; <a href="https://github.com/hanhan1118/yingge-studio/releases/tag/v1.0.0">版本说明 · v1.0.0</a></p>
+  <p><a href="docs/eight-beats.md"><strong>免安装体验八拍</strong></a> &nbsp; · &nbsp; <a href="https://github.com/hanhan1118/yingge-studio/releases/download/v1.0.0/yingge-studio-offline.zip"><strong>↓ 下载离线运行包 · 59.5 MiB</strong></a> &nbsp; · &nbsp; <a href="https://github.com/hanhan1118/yingge-studio/releases/tag/v1.0.0">版本说明 · v1.0.0</a></p>
 </div>
 
 ![阿槌与合成练习者同步练习，切换错拍后金色参考骨架与绿色关节点分离](docs/demo.gif)
@@ -12,7 +12,7 @@
 
 **六节原创练习 · 十二个身体关节 · 浏览器本机识别**
 
-无需账号或 API 密钥，免摄像头即可体验。[查看操作指南](docs/controls.md)
+直接在 GitHub 上打开[八拍图解](docs/eight-beats.md)，猜猜下一拍的动作，再对照两张骨架图找出差异。无需安装、登录或开启摄像头。
 
 ## 快速上手
 
