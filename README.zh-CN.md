@@ -1,31 +1,54 @@
 <div align="center">
-  <img src="public/emblem.svg" alt="" width="60" />
+  <img src="public/emblem.svg" alt="" width="54" />
   <h1>英歌习舞堂 · Yingge Studio</h1>
   <p><strong>跟着英歌虎“阿槌”学八拍。错开一拍，看看双手差在哪里。</strong></p>
-  <p><a href="README.md">English</a> · 简体中文 · <a href="#快速上手">快速上手</a> · <a href="docs/engineering.md">识别与评分</a> · <a href="CONTRIBUTING.md">参与贡献</a></p>
+  <p><a href="README.md">English</a> · 简体中文 · <a href="#快速上手">快速上手</a> · <a href="docs/controls.md">操作指南</a> · <a href="docs/engineering.md">识别与评分</a></p>
+  <p><a href="https://github.com/hanhan1118/yingge-studio/releases/download/v1.0.0/yingge-studio-offline.zip"><strong>↓ 下载离线运行包 · 59.5 MiB</strong></a> &nbsp; · &nbsp; <a href="https://github.com/hanhan1118/yingge-studio/releases/tag/v1.0.0">版本说明 · v1.0.0</a></p>
 </div>
 
 ![阿槌与合成练习者同步练习，切换错拍后金色参考骨架与绿色关节点分离](docs/demo.gif)
 
-左边是原创角色阿槌，右边是同一套动作驱动的合成练习者。观察展臂时的手腕，切换到错拍样例，就能看出示范与练习者的差异。**不用摄像头也能体验，无需账号、API 密钥或云端推理服务。**
+观察展臂时的手腕。左边是原创角色阿槌，右边是合成练习者。前半段两边同步，后半段错开一拍，金色参考线就能显出动作的差异。
+
+**六节原创练习 · 十二个身体关节 · 浏览器本机识别**
+
+无需账号或 API 密钥，免摄像头即可体验。[查看操作指南](docs/controls.md)
 
 ## 快速上手
 
-建议使用 Node.js 24 LTS 和 npm。在项目目录运行
+### 直接运行离线版
 
-```sh
-npm ci
-npm run dev
-```
+下载并完整解压[离线运行包](https://github.com/hanhan1118/yingge-studio/releases/download/v1.0.0/yingge-studio-offline.zip)。包内已有模型和浏览器运行文件。电脑需安装 Python 3.9+ 或 Node.js 22+。
 
-打开终端打印的本机地址，通常为 [localhost:5173](http://localhost:5173)。建议使用支持 H.264 播放的新版桌面 Chrome 或 Edge。模型已随源码提供，启动脚本会准备两套本地推理环境。
+| 系统                      | 启动方式                                                                     |
+| ------------------------- | ---------------------------------------------------------------------------- |
+| Windows                   | 双击 `start-windows.cmd`                                                     |
+| macOS 或 Linux            | 在解压目录运行 `sh start.command`                                            |
+| 任意已安装 Node.js 的系统 | 运行 `node scripts/server.mjs`，打开 [127.0.0.1:3000](http://127.0.0.1:3000) |
+
+使用期间保持终端开启。如果下载的是 GitHub 自动生成的 Source code 压缩包，请按下方源码步骤启动。
+
+### 试试错开一拍
 
 1. 点击 **用样例体验**，等绿色骨架出现。
 2. 点击双圆图标 **叠加参考骨架**，观察金色参考线。
 3. 点击 **试试错开一拍**，在展臂时比较手腕的位置，再点 **恢复同步**。
 4. 想自己试跳时，退出样例，点击 **开启摄像头**。正面全身入镜，清空周围障碍，空手小幅练习。感到不适请立即停止。
 
-体验离线版时，依次运行 `npm run build` 和 `npm run serve`，打开 [127.0.0.1:3000](http://127.0.0.1:3000)。在 **练习设置** 选择 **提前下载**，建议预留约 100 MB 空间。外站节目仍需联网观看。
+在构建版的 **练习设置** 里选择 **提前下载**，即可缓存应用、课程与模型。建议预留约 100 MB 空间。外站节目仍需联网观看。
+
+### 从源码运行
+
+建议使用 Node.js 24 LTS、npm 和支持 H.264 的新版桌面 Chrome 或 Edge。
+
+```sh
+git clone --depth 1 https://github.com/hanhan1118/yingge-studio.git
+cd yingge-studio
+npm ci
+npm run dev
+```
+
+打开终端打印的本机地址，通常为 [localhost:5173](http://localhost:5173)。需要带离线缓存的完整构建版时，依次运行 `npm run build` 和 `npm run serve`。
 
 ## 六节原创启蒙课
 
@@ -51,6 +74,10 @@ npm run dev
 
 ## 开发与验证
 
+[![自动检查](https://github.com/hanhan1118/yingge-studio/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/hanhan1118/yingge-studio/actions/workflows/ci.yml)
+
+界面使用 React 和 TypeScript，三维角色由 Three.js 渲染，姿态识别使用 MediaPipe，并提供 LiteRT 兼容方案。[合成回放](docs/engineering.md#replay--合成对照)比较同一套动作在不同节拍下的结果。
+
 | 命令               | 用途                                                     |
 | ------------------ | -------------------------------------------------------- |
 | `npm run check`    | 格式、严格类型、单元测试与合成样例回放                   |
@@ -60,7 +87,9 @@ npm run dev
 
 运行浏览器测试前请先构建，并执行 `npx playwright install chromium`，或用 `CHROMIUM` 指向本机兼容的 Chrome 或 Chromium。详见[工程说明与回放结果](docs/engineering.md)。这些合成测试只能验证软件流程，未验证真人学习效果。
 
-从[课程定义](src/motion/lessons.ts)、[姿态比较](src/motion/compare.ts)或[传承资料来源](src/heritage/origins.ts)开始阅读。欢迎补充无障碍体验、测试用例和可靠出处。请按[贡献说明](CONTRIBUTING.md)用内置样例复现问题，避免公开个人影像。
+从[课程定义](src/motion/lessons.ts)、[姿态比较](src/motion/compare.ts)或[传承资料来源](src/heritage/origins.ts)开始阅读。欢迎补充无障碍体验、测试用例和可靠出处。请用内置样例复现问题，避免公开个人影像。
+
+[反馈问题](https://github.com/hanhan1118/yingge-studio/issues/new?template=bug.yml) · [补充传承资料](https://github.com/hanhan1118/yingge-studio/issues/new?template=source.yml) · [贡献说明](CONTRIBUTING.md)
 
 ## 许可
 
