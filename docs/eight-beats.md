@@ -2,17 +2,17 @@
 
 # Try the first eight beats · 八拍初体验
 
-[English](../README.md) · [中文](../README.zh-CN.md) · [Get the offline app · 下载离线版](https://github.com/hanhan1118/yingge-studio/releases/tag/v1.0.0)
+[English](../README.md) · [中文](../README.zh-CN.md) · [Get the offline app · 下载离线版](https://github.com/hanhan1118/yingge-studio/releases/tag/v1.1.0)
 
-**No install, camera or sign-in needed.** Follow A-Chui from left to right. Count out loud at a comfortable pace. Keep your hands empty, give yourself room and stop if anything hurts.
+**No install, camera or sign-in needed.** Follow Xiaobang from left to right. Count out loud at a comfortable pace. Keep your hands empty, give yourself room and stop if anything hurts.
 
-**无需安装、摄像头或登录。** 跟着阿槌从左往右看，按舒服的速度数拍。注意周边空间，空手小幅练习，感到不适请停止。
+**无需安装、摄像头或登录。** 跟着小棒从左往右看，按舒服的速度数拍。注意周边空间，空手小幅练习，感到不适请停止。
 
 ## 1–4 · Settle into the stance · 开步与下沉
 
-|                               1                                |                            2                            |                                3                                |                               4                                |
-| :------------------------------------------------------------: | :-----------------------------------------------------: | :-------------------------------------------------------------: | :------------------------------------------------------------: |
-| ![Begin with bent elbows · 屈肘起势](../public/tiger/0-0.webp) | ![Raise the hands · 双手架起](../public/tiger/0-1.webp) | ![Bend the knees slightly · 双膝微屈](../public/tiger/0-2.webp) | ![Bring the hands closer · 双手内收](../public/tiger/0-3.webp) |
+|                                 1                                 |                             2                              |                                 3                                  |                                 4                                 |
+| :---------------------------------------------------------------: | :--------------------------------------------------------: | :----------------------------------------------------------------: | :---------------------------------------------------------------: |
+| ![Begin with bent elbows · 屈肘起势](../public/xiaobang/0-0.webp) | ![Raise the hands · 双手架起](../public/xiaobang/0-1.webp) | ![Bend the knees slightly · 双膝微屈](../public/xiaobang/0-2.webp) | ![Bring the hands closer · 双手内收](../public/xiaobang/0-3.webp) |
 
 Stand with your feet apart. Soften your knees and bring your hands closer to your chest. Notice how far apart your hands are on beat four.
 
@@ -20,9 +20,9 @@ Stand with your feet apart. Soften your knees and bring your hands closer to you
 
 **Which pose comes next? · 下一拍是哪一个动作？**
 
-|                             A                              |                                  B                                   |
-| :--------------------------------------------------------: | :------------------------------------------------------------------: |
-| ![Hands remain close · 双手靠近](../public/tiger/0-6.webp) | ![Arms spread to the sides · 手臂向外展开](../public/tiger/0-4.webp) |
+|                               A                               |                                    B                                    |
+| :-----------------------------------------------------------: | :---------------------------------------------------------------------: |
+| ![Hands remain close · 双手靠近](../public/xiaobang/0-6.webp) | ![Arms spread to the sides · 手臂向外展开](../public/xiaobang/0-4.webp) |
 
 <details>
 <summary>Choose A · 我选 A</summary>
@@ -44,9 +44,9 @@ Yes. Open your arms while keeping your feet planted. Leave a little bend in the 
 
 ## 5–8 · Open and return · 展臂与回正
 
-|                         5                          |                              6                               |                            7                             |                              8                               |
-| :------------------------------------------------: | :----------------------------------------------------------: | :------------------------------------------------------: | :----------------------------------------------------------: |
-| ![Open both arms · 展臂](../public/tiger/0-4.webp) | ![Keep the elbows soft · 保持屈肘](../public/tiger/0-5.webp) | ![Bring the hands back · 收槌](../public/tiger/0-6.webp) | ![Return to the ready pose · 回正](../public/tiger/0-7.webp) |
+|                           5                           |                                6                                |                              7                              |                                8                                |
+| :---------------------------------------------------: | :-------------------------------------------------------------: | :---------------------------------------------------------: | :-------------------------------------------------------------: |
+| ![Open both arms · 展臂](../public/xiaobang/0-4.webp) | ![Keep the elbows soft · 保持屈肘](../public/xiaobang/0-5.webp) | ![Bring the hands back · 收槌](../public/xiaobang/0-6.webp) | ![Return to the ready pose · 回正](../public/xiaobang/0-7.webp) |
 
 Try the full eight beats once more. Let your breathing stay easy through the transition from four to five.
 

@@ -230,7 +230,7 @@ export function Importer(p: LibraryProps) {
                 </fieldset>
               )}
               {src.demo ? (
-                <p className="demo-license">这是本站原创样例，可试用阿槌重演。</p>
+                <p className="demo-license">这是本站原创样例，可试用小棒重演。</p>
               ) : (
                 <label className="consent animation-consent">
                   <input
@@ -240,7 +240,7 @@ export function Importer(p: LibraryProps) {
                     onChange={(e) => permit(e.currentTarget.checked)}
                   />
                   <span>
-                    可选。我另有权把本片动作改编为角色动画，同意在本机用阿槌近似重演。未勾选时只做画面和姿态对照。
+                    可选。我另有权把本片动作改编为角色动画，同意在本机用小棒近似重演。未勾选时只做画面和姿态对照。
                   </span>
                 </label>
               )}

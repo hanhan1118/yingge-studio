@@ -51,7 +51,7 @@ test('six complete practice sequences and finite joint tracks', () => {
     const beats = 2 * c.groups.length
     assert.ok(seconds(c) > 25 && seconds(c) < 42)
     for (let j = 0; j < beats; j++) {
-      assert(existsSync('public/tiger/atlas/' + i + '-' + j + '.webp'))
+      assert(existsSync('public/xiaobang/atlas/' + i + '-' + j + '.webp'))
       assert(existsSync('public' + still(i, Math.floor(j / 2), j % 2)))
     }
     for (let frame = 0; frame < beats * 20; frame++) {

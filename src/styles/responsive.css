@@ -704,12 +704,12 @@
   .beats span {
     gap: 8px;
   }
-  .tiger,
+  .xiaobang,
   .anatomy {
     bottom: 5%;
     height: 97%;
   }
-  .teacher:has(.beats) .tiger {
+  .teacher:has(.beats) .xiaobang {
     height: 90%;
     bottom: 10%;
   }
@@ -970,11 +970,11 @@ body.focused {
   flex: 1;
   background-size: cover;
 }
-.full .tiger {
+.full .xiaobang {
   max-width: 100%;
 }
-.full .tiger img,
-.full .tiger canvas {
+.full .xiaobang img,
+.full .xiaobang canvas {
   object-fit: contain;
   object-position: bottom center;
 }
@@ -1338,7 +1338,7 @@ body.focused {
 }
 .both .bones,
 .both .ground-shadow,
-.both .tiger,
+.both .xiaobang,
 .both .anatomy,
 .paired .bones {
   filter: none;
@@ -1364,7 +1364,7 @@ body.focused {
 .replay .teacher-note {
   bottom: 10px;
 }
-.replay .tiger {
+.replay .xiaobang {
   height: 93%;
   bottom: 8%;
 }
@@ -1381,7 +1381,7 @@ body.focused {
     font-size: 12px;
     padding: 0 7px;
   }
-  .replay .tiger {
+  .replay .xiaobang {
     height: 87%;
     bottom: 11%;
   }

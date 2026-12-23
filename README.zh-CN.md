@@ -1,14 +1,14 @@
 <div align="center">
   <img src="public/emblem.svg" alt="" width="54" />
   <h1>英歌习舞堂 · Yingge Studio</h1>
-  <p><strong>跟着英歌虎“阿槌”学八拍。错开一拍，看看双手差在哪里。</strong></p>
+  <p><strong>跟着企鹅“小棒”和小狮子学八拍。错开一拍，看看双手差在哪里。</strong></p>
   <p><a href="README.md">English</a> · 简体中文 · <a href="#快速上手">快速上手</a> · <a href="docs/controls.md">操作指南</a> · <a href="docs/engineering.md">识别与评分</a></p>
-  <p><a href="docs/eight-beats.md"><strong>免安装体验八拍</strong></a> &nbsp; · &nbsp; <a href="https://github.com/hanhan1118/yingge-studio/releases/download/v1.0.0/yingge-studio-offline.zip"><strong>↓ 下载离线运行包 · 59.5 MiB</strong></a> &nbsp; · &nbsp; <a href="https://github.com/hanhan1118/yingge-studio/releases/tag/v1.0.0">版本说明 · v1.0.0</a></p>
+  <p><a href="docs/eight-beats.md"><strong>免安装体验八拍</strong></a> &nbsp; · &nbsp; <a href="https://github.com/hanhan1118/yingge-studio/releases/latest/download/yingge-studio-offline.zip"><strong>↓ 下载离线运行包</strong></a> &nbsp; · &nbsp; <a href="https://github.com/hanhan1118/yingge-studio/releases/tag/v1.1.0">版本说明 · v1.1.0</a></p>
 </div>
 
-![阿槌与合成练习者同步练习，切换错拍后金色参考骨架与绿色关节点分离](docs/demo.gif)
+![小棒与合成练习者同步练习，切换错拍后金色参考骨架与绿色关节点分离](docs/demo.gif)
 
-观察展臂时的手腕。左边是原创角色阿槌，右边是合成练习者。前半段两边同步，后半段错开一拍，金色参考线就能显出动作的差异。
+观察展臂时的手腕。左边的小棒带你练动作，小狮子点头提示节拍。右边是合成练习者。前半段两边同步，后半段错开一拍，金色参考线就能显出动作的差异。
 
 **六节原创练习 · 十二个身体关节 · 浏览器本机识别**
 
@@ -18,7 +18,7 @@
 
 ### 直接运行离线版
 
-下载并完整解压[离线运行包](https://github.com/hanhan1118/yingge-studio/releases/download/v1.0.0/yingge-studio-offline.zip)。包内已有模型和浏览器运行文件。电脑需安装 Python 3.9+ 或 Node.js 22+。
+下载并完整解压[离线运行包](https://github.com/hanhan1118/yingge-studio/releases/latest/download/yingge-studio-offline.zip)。包内已有模型和浏览器运行文件。电脑需安装 Python 3.9+ 或 Node.js 22+。
 
 | 系统                      | 启动方式                                                                     |
 | ------------------------- | ---------------------------------------------------------------------------- |

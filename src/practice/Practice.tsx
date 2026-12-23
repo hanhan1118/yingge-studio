@@ -481,13 +481,13 @@ export function Practice(props: Props) {
                 <i />
                 {clip
                   ? puppet
-                    ? '阿槌重演'
+                    ? '小棒重演'
                     : clip.example
                       ? '合成示范'
                       : '授权示范'
                   : anatomy
                     ? '人体骨架'
-                    : '阿槌示范'}
+                    : '小棒示范'}
               </div>
               <div className="stage-options">
                 {clip ? (
@@ -497,7 +497,7 @@ export function Practice(props: Props) {
                         className="glass puppet"
                         onClick={() => reenact(!puppet)}
                         aria-pressed={puppet}
-                        aria-label="阿槌重演"
+                        aria-label="小棒重演"
                         title="仅用获准改编的姿态近似重演"
                       >
                         <img src="/emblem.svg" alt="" />

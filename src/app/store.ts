@@ -95,5 +95,5 @@ export const groupFor = (ci: number, idx: number) => {
 export function still(ci: number, group: number, beat?: number) {
   const [k, g] = groupFor(ci, group),
     p = beat ?? (k === 0 && (g === 1 || g === 3) ? 1 : 0)
-  return '/tiger/' + k + '-' + (g * 2 + p) + '.webp'
+  return '/xiaobang/' + k + '-' + (g * 2 + p) + '.webp'
 }

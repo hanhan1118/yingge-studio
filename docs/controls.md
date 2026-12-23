@@ -1,12 +1,12 @@
 # Using Yingge Studio · 跟练操作指南
 
-[English README](../README.md) · [中文首页](../README.zh-CN.md) · [Offline app · 离线运行包](https://github.com/hanhan1118/yingge-studio/releases/download/v1.0.0/yingge-studio-offline.zip)
+[English README](../README.md) · [中文首页](../README.zh-CN.md) · [Offline app · 离线运行包](https://github.com/hanhan1118/yingge-studio/releases/latest/download/yingge-studio-offline.zip)
 
 ## First exercise · 第一次练习
 
-Choose **用样例体验** on the right. Watch a full eight beats before changing anything. On beats five and six the tiger spreads its arms. Click the overlapping circles to add a gold reference. Then try **试试错开一拍** and compare where the wrists are when the arms open. The green skeleton follows a synthetic learner. **恢复同步** returns the sample to its original timing.
+Choose **用样例体验** on the right. Count eight nods of the lion cub before changing anything. On beats five and six Xiaobang spreads its arms. Click the overlapping circles to add a gold reference. Then try **试试错开一拍** and compare where the wrists are when the arms open. The green skeleton follows a synthetic learner. **恢复同步** returns the sample to its original timing.
 
-点击右侧 **用样例体验**，先看一轮完整八拍。第五、第六拍，阿槌向两侧展臂。点击双圆按钮叠加金色参考线，再点 **试试错开一拍**，比较展臂时绿色骨架与金色参考的手腕位置。点击 **恢复同步** 可还原样例。
+点击右侧 **用样例体验**，先跟着小狮子的点头数完八拍。第五、第六拍，小棒向两侧展臂。点击双圆按钮叠加金色参考线，再点 **试试错开一拍**，比较展臂时绿色骨架与金色参考的手腕位置。点击 **恢复同步** 可还原样例。
 
 | Control             | English                          | 中文提示                         |
 | ------------------- | -------------------------------- | -------------------------------- |

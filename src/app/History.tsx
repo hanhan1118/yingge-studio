@@ -113,7 +113,7 @@ export function History(p: LibraryProps) {
           <div className="empty-records">
             <div className="empty-image">
               <Motif />
-              <img src="/tiger/cover4.webp" alt="" />
+              <img src="/xiaobang/cover4.webp" alt="" />
             </div>
             <h2>还没有练习记录</h2>
             <p>
@@ -140,7 +140,7 @@ export function History(p: LibraryProps) {
             return (
               <article className="record" key={e.id}>
                 <div className="record-line">
-                  <img alt="" src={'/tiger/cover' + e.course + '.webp'} />
+                  <img alt="" src={'/xiaobang/cover' + e.course + '.webp'} />
                   <div className="rec-name">
                     <h3>{c.name}</h3>
                     <small>

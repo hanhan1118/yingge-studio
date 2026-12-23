@@ -7,7 +7,7 @@ const lines = [
   'Artwork, character designs, choreography, demonstration videos and cultural material have separate rights. See ASSETS.md in the source distribution. Third-party components retain their original terms.',
   'Third-party attribution and software notices',
   '',
-  'All training sequences, the articulated tiger, graphics and synthetic practice actor in this demonstration were authored for this project. The courtyard illustrations were generated for it with OpenAI image generation. No referenced television footage, performances, video frames, voice recordings, face images, or program soundtracks are distributed with the site.',
+  'The Xiaobang penguin and lion cub models were created for this project from a supplied character reference. The training sequences and synthetic practice actor were built for this demonstration. The courtyard illustrations were generated for it with OpenAI image generation. No referenced television footage, performances, video frames, voice recordings, face images, or program soundtracks are distributed with the site.',
   'Linked sources retain their respective rights. A reference is not an endorsement or an authorization to reproduce third-party material.',
   '',
   'Google LiteRT.js 2.6.0 (@litertjs/core and @litertjs/wasm-utils, including the compatibility WebAssembly runtime), The Google AI Edge Authors, Apache License 2.0. Bundled for browsers without usable WebGL. https://github.com/google-ai-edge/LiteRT',

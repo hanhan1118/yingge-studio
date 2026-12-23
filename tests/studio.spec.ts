@@ -100,3 +100,31 @@ test('static server supports video seeking and rejects data submissions', async 
   expect((await request.post('/')).status()).toBe(405)
   expect((await request.get('/package.json')).status()).toBe(404)
 })
+
+test('the lion keeps time in front view and yields to skeleton and 3D controls', async ({
+  page,
+}) => {
+  await page.goto('/')
+  const cub = page.getByRole('img', { name: '小狮子随节拍点头' })
+  await expect(cub).toBeVisible()
+  await expect(page.locator('.xiaobang img')).toHaveAttribute('src', '/xiaobang/cover0.webp')
+  await page.getByRole('button', { name: '人体比例骨架' }).click()
+  await expect(cub).toHaveCount(0)
+  await expect(page.locator('.anatomy')).toBeVisible()
+  await page.getByRole('button', { name: '人体比例骨架' }).click()
+  await page.getByRole('button', { name: '旋转 3D 视角' }).click()
+  await expect(page.locator('.xiaobang canvas').last()).toBeVisible()
+  await page.getByRole('button', { name: '左侧看示范' }).click()
+  await expect(page.getByLabel('左右旋转视角')).toHaveValue('-0.85')
+  await expect(cub).toHaveCount(0)
+  await page.getByRole('button', { name: '旋转 3D 视角' }).click()
+  await expect(cub).toBeVisible()
+  await page.locator('.try').click()
+  const initial = await cub.evaluate((el) => getComputedStyle(el).backgroundPosition)
+  await expect
+    .poll(() => cub.evaluate((el) => getComputedStyle(el).backgroundPosition))
+    .not.toBe(initial)
+  await page.emulateMedia({ reducedMotion: 'reduce' })
+  await expect(cub).toHaveCSS('background-position', /^0(px|%) 0(px|%)$/)
+  expect(await page.evaluate(() => window.cameraCalls.length)).toBe(0)
+})

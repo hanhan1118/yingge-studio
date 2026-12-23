@@ -40,7 +40,7 @@ function Lessons(p: LibraryProps) {
                 style={{ '--tint': c.color } as React.CSSProperties}
               >
                 <span className="card-number">第{names[i]}课</span>
-                <img src={'/tiger/cover' + i + '.webp'} loading="lazy" alt="" />
+                <img src={'/xiaobang/cover' + i + '.webp'} loading="lazy" alt="" />
                 <span className="round-play">
                   <Play size={18} fill="currentColor" />
                 </span>

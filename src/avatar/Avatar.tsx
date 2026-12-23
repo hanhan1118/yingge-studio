@@ -3,7 +3,7 @@ import { still } from '../app/store'
 import { clamp, edges, joints, sample, type Joint } from '../motion/dance'
 import { courses } from '../motion/lessons'
 
-const atlas = (k: number, i: number) => '/tiger/atlas/' + k + '-' + i + '.webp'
+const atlas = (k: number, i: number) => '/xiaobang/atlas/' + k + '-' + i + '.webp'
 const cache = new Map<string, Promise<HTMLImageElement>>()
 function preload(src: string) {
   let value = cache.get(src)
@@ -101,7 +101,7 @@ export function Anatomy({ index, beat }: { index: number; beat: number }) {
   )
 }
 
-type Stage = ReturnType<(typeof import('./tiger'))['tigerStage']>
+type Stage = ReturnType<(typeof import('./xiaobang'))['xiaobangStage']>
 export function Avatar({
   index,
   beat,
@@ -138,10 +138,10 @@ export function Avatar({
       if (!cancelled) onError('此设备暂不支持 3D 视角，可以继续使用正面示范')
     }
     node.addEventListener('webglcontextlost', fail)
-    import('./tiger')
-      .then(({ tigerStage }) => {
+    import('./xiaobang')
+      .then(({ xiaobangStage }) => {
         if (cancelled || !gl.current) return
-        const st = (stage.current = tigerStage(
+        const st = (stage.current = xiaobangStage(
           node,
           Math.min(
             1000,
@@ -196,22 +196,36 @@ export function Avatar({
     }
   }, [index, b, f, n, cover, hasGL, fallback])
   return (
-    <div className="tiger" aria-label="原创英歌虎阿槌示范" role="img">
-      {!hasGL && (cover || fallback || !hasImg) && (
-        <img
-          alt=""
-          draggable="false"
-          src={cover ? '/tiger/cover' + index + '.webp' : still(index, Math.floor(b / 2), b % 2)}
+    <>
+      {!rotate && (
+        <div
+          role="img"
+          className="lion-beat"
+          aria-label="小狮子随节拍点头"
+          style={{
+            backgroundPosition: `${((f % 4) * 100) / 3}% ${(Math.floor(f / 4) * 100) / 3}%`,
+          }}
         />
       )}
-      <canvas
-        width={588}
-        height={490}
-        ref={paint}
-        style={{ visibility: hasImg && !cover && !hasGL && !fallback ? 'visible' : 'hidden' }}
-      />
-      {rotate && <canvas ref={gl} style={{ visibility: hasGL ? 'visible' : 'hidden' }} />}
-    </div>
+      <div className="xiaobang" aria-label="企鹅小棒示范" role="img">
+        {!hasGL && (cover || fallback || !hasImg) && (
+          <img
+            alt=""
+            draggable="false"
+            src={
+              cover ? '/xiaobang/cover' + index + '.webp' : still(index, Math.floor(b / 2), b % 2)
+            }
+          />
+        )}
+        <canvas
+          width={588}
+          height={490}
+          ref={paint}
+          style={{ visibility: hasImg && !cover && !hasGL && !fallback ? 'visible' : 'hidden' }}
+        />
+        {rotate && <canvas ref={gl} style={{ visibility: hasGL ? 'visible' : 'hidden' }} />}
+      </div>
+    </>
   )
 }
 
@@ -227,7 +241,7 @@ export function Angle({ yaw, setYaw }: { yaw: number; setYaw: (y: number) => voi
         min="-1.24"
         max="1.24"
         value={yaw}
-        step=".02"
+        step=".01"
         onChange={(e) => setYaw(clamp(+e.target.value, -1.24, 1.24))}
       />
       <button onClick={() => setYaw(0.85)} aria-label="右侧看示范">
@@ -257,10 +271,10 @@ export function Puppet({ clip, time, failure }: { clip: Clip; time: number; fail
       if (!disposed) last.current.failure()
     }
     node.addEventListener('webglcontextlost', fail)
-    import('./tiger')
-      .then(({ tigerStage }) => {
+    import('./xiaobang')
+      .then(({ xiaobangStage }) => {
         if (disposed || !clip.allowPuppet) return
-        stage.current = tigerStage(
+        stage.current = xiaobangStage(
           node,
           Math.min(820, Math.max(460, Math.round(node.clientHeight * window.devicePixelRatio))),
         )
@@ -280,13 +294,13 @@ export function Puppet({ clip, time, failure }: { clip: Clip; time: number; fail
   }, [time, ready])
   return (
     <>
-      <div className="tiger" role="img" aria-label="基于获准分析的本机片段近似重演">
+      <div className="xiaobang" role="img" aria-label="基于获准分析的本机片段近似重演">
         <canvas ref={canvas} style={{ visibility: ready && p ? 'visible' : 'hidden' }} />
       </div>
       {p && ready ? (
         <span className="teacher-note">二维姿态近似重演 · 槌向为示意</span>
       ) : (
-        <div className="teacher-note">{!ready ? '正在准备阿槌…' : '参考关节不可用，暂停重演'}</div>
+        <div className="teacher-note">{!ready ? '正在准备小棒…' : '参考关节不可用，暂停重演'}</div>
       )}
     </>
   )

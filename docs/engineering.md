@@ -9,7 +9,7 @@
 | [src/app](../src/app)                             | Course library, dialogs, preferences, progress              | 课程库、对话框、设置与汇总             |
 | [src/motion](../src/motion)                       | Lesson keys, kinematics, timing, frame gates, scoring       | 课程关键帧、插值、时序、姿态筛选与评分 |
 | [src/vision](../src/vision)                       | Video decoding and local inference                          | 视频解码与本机推理                     |
-| [src/avatar](../src/avatar)                       | Tiger rig, WebGL view, sprite playback                      | 角色骨架、三维视图与精灵图播放         |
+| [src/avatar](../src/avatar)                       | Penguin rig, WebGL view, sprite playback                    | 角色骨架、三维视图与精灵图播放         |
 | [src/practice](../src/practice)                   | Camera lifecycle, playback, rhythm, local clips and results | 摄像头、播放器、节拍、本地片段与结果   |
 | [src/heritage](../src/heritage)                   | Source links and viewing notes                              | 出处与导赏                             |
 | [src/ui](../src/ui) · [src/styles](../src/styles) | Shared controls, artwork and responsive layout              | 公共组件与响应式布局                   |
@@ -24,7 +24,7 @@ flowchart LR
   C -->|No| D[Pause comparison]
   C -->|Yes| E[12 body joints]
   F[Lesson and beat] --> G[Human reference pose]
-  F --> H[Tiger animation]
+  F --> H[Xiaobang animation]
   E --> I[Compare angles and distances]
   G --> I
   I --> J[Highlight a joint and suggest a change]
@@ -78,3 +78,11 @@ The build expects the root of a dedicated origin. Serve only `dist/`, including 
 After building, run `python3 scripts/package.py` with Python 3.9+ to assemble `artifacts/yingge-studio-offline.zip` and its SHA-256 file. Extract the archive before using its [launcher](../scripts/desktop/START.md).
 
 构建完成后运行 `python3 scripts/package.py` 可在本机生成离线压缩包及校验文件。完整解压后按包内 START.md 启动。
+
+## Xiaobang and the beat cue · 小棒与拍点
+
+The front view reads 16 poses per beat from the same Three.js rig as the interactive view. A separate 4 × 4 lion sheet uses the same fractional beat. The lesson clock drives both, so pausing, scrubbing and speed changes need no second timer. The cub disappears in the skeleton and rotation views. With reduced motion enabled the cub stays still. Neither model is an input to pose scoring.
+
+The committed WebPs are ready to use. To rebuild them after editing the rig, run `npx playwright install chromium` and `npm run art` from the repository root. Use a CJK font such as Noto Serif CJK SC for the crown and name tag. To rebuild one set, run `npm run art -- lion`, `npm run art -- still` or `npm run art -- atlas`.
+
+正面示范每拍使用 16 帧，小狮子与小棒共用课程时钟。暂停、拖动和变速时，两者保持同步。切换三维旋转或人体骨架时，小狮子隐藏。开启系统“减少动态效果”后，小狮子保持静止。动作比较使用人体关节点。修改模型后可用 `npm run art` 重新生成素材，普通运行无需重新渲染。

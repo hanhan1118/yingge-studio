@@ -33,7 +33,7 @@ export function Result({
       body={
         <div className="result">
           <div className="result-top">
-            <img src={'/tiger/cover' + (clip ? 0 : course) + '.webp'} alt="" />
+            <img src={'/xiaobang/cover' + (clip ? 0 : course) + '.webp'} alt="" />
             <div>
               <small>
                 {c.name} · {lengthText(report.elapsed)}

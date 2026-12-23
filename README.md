@@ -1,14 +1,14 @@
 <div align="center">
   <img src="public/emblem.svg" alt="" width="54" />
   <h1>Yingge Studio · 英歌习舞堂</h1>
-  <p><strong>Practice Yingge dance with a 3D tiger. See what changes when you move one beat late.</strong></p>
+  <p><strong>Follow Xiaobang the penguin. Count eight beats with the lion cub.</strong></p>
   <p>English · <a href="README.zh-CN.md">简体中文</a> · <a href="#quick-start">Quick start</a> · <a href="docs/controls.md">Control guide</a> · <a href="docs/engineering.md">How scoring works</a></p>
-  <p><a href="docs/eight-beats.md"><strong>Try eight beats on GitHub</strong></a> &nbsp; · &nbsp; <a href="https://github.com/hanhan1118/yingge-studio/releases/download/v1.0.0/yingge-studio-offline.zip"><strong>↓ Download offline app · 59.5 MiB</strong></a> &nbsp; · &nbsp; <a href="https://github.com/hanhan1118/yingge-studio/releases/tag/v1.0.0">Release notes · v1.0.0</a></p>
+  <p><a href="docs/eight-beats.md"><strong>Try eight beats on GitHub</strong></a> &nbsp; · &nbsp; <a href="https://github.com/hanhan1118/yingge-studio/releases/latest/download/yingge-studio-offline.zip"><strong>↓ Download offline app</strong></a> &nbsp; · &nbsp; <a href="https://github.com/hanhan1118/yingge-studio/releases/tag/v1.1.0">Release notes · v1.1.0</a></p>
 </div>
 
-![Yingge Studio showing the tiger and a synthetic learner, then a one-beat offset and a reference skeleton](docs/demo.gif)
+![Yingge Studio showing Xiaobang the penguin and a synthetic learner, then a one-beat offset and a reference skeleton](docs/demo.gif)
 
-Watch the wrists as the arms open. The tiger and the synthetic learner follow the same exercise. Halfway through, the learner slips one beat out of sync. The gold guide shows the difference.
+Watch Xiaobang’s wrists as the arms open. The little lion nods on each beat. The synthetic learner on the right starts in sync. Halfway through, the learner slips one beat out of sync. The gold guide shows the difference.
 
 **Six original lessons · 12 tracked joints · On-device pose estimation**
 
@@ -18,7 +18,7 @@ Try the [eight-beat picture lesson](docs/eight-beats.md) here without installing
 
 ### Run the offline app
 
-Download the [offline ZIP](https://github.com/hanhan1118/yingge-studio/releases/download/v1.0.0/yingge-studio-offline.zip) and extract the entire folder. The model and runtime files are included. Use Python 3.9+ or Node.js 22+.
+Download the [offline ZIP](https://github.com/hanhan1118/yingge-studio/releases/latest/download/yingge-studio-offline.zip) and extract the entire folder. The model and runtime files are included. Use Python 3.9+ or Node.js 22+.
 
 | Platform            | How to start                                                                     |
 | ------------------- | -------------------------------------------------------------------------------- |

@@ -1,9 +1,10 @@
 {
   "name": "yingge-studio",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "scripts": {
+    "art": "node scripts/art/bake.mjs",
     "prepare:assets": "node scripts/vendor.mjs && node scripts/notice.mjs",
     "predev": "npm run prepare:assets",
     "dev": "vite",
@@ -39,7 +40,7 @@
     "@playwright/test": "1.66.1"
   },
   "license": "MIT",
-  "description": "Browser-based Yingge dance practice with a 3D tiger and local pose estimation",
+  "description": "Browser-based Yingge dance practice with Xiaobang, a lion cub beat guide and on-device pose estimation",
   "engines": {
     "node": ">=22.18.0"
   }
