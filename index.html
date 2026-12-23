@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf7f1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; frame-src 'none'; form-action 'none'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self' blob:; worker-src 'self' blob:; media-src 'self' blob:; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; font-src 'self'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="description" content="英歌习舞堂 · 潮汕英歌舞互动跟练。请使用分配的试用账号和密码登录。">
+<title>英歌习舞堂 · 用户试用</title>
+<link rel="icon" href="/yingge-studio/entrance/seal.svg">
+<style id="trial-style">
+@font-face{font-family:ink;src:url('/yingge-studio/entrance/ink.woff')format('woff');font-display:swap}
+*{box-sizing:border-box}
+:root{--red:#b32d1a;--dark:#29261f;--muted:#69625a;--green:#145e51;--sand:#e3dbce}
+body{margin:0;color:var(--dark);background:#faf7f1;font:1rem/1.55 system-ui,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 87% 6%,#fffff9 0,transparent 46%),radial-gradient(ellipse at 23% 90%,#f4e4c8 0,transparent 54%)}
+header,footer,main{width:min(91.6%,1196px)}
+header,footer,.seal,.scope,.info,.footlink,.cap{display:flex;align-items:center}
+header,footer{justify-content:space-between}
+header{margin:clamp(19px,4.8vh,56px) auto 0}
+.seal{gap:11px}.seal span{font:2.25rem/1.1 ink,STKaiti,serif;color:#231e19}
+.seal img{width:46px;height:46px}
+.scope{gap:11px;font-size:.91rem;letter-spacing:.075em;color:#685c4b}
+.scope:before{content:"";width:32px;border-top:1px solid #b58958}
+main{margin:auto;display:flex;align-items:center;padding:36px 0}
+.panel{width:100%;background:#fffefa;box-shadow:0 22px 75px #4d301112,0 3px 9px #6c46200b;border:1px solid #e9dfcf;overflow:hidden;border-radius:25px;display:grid;grid-template-columns:minmax(0,1.32fr) minmax(398px,1fr)}
+figure{margin:0;position:relative;min-height:100%;overflow:hidden;background:#f4d5ab url('/yingge-studio/entrance/court.webp') center center/cover no-repeat}
+figure:after{content:"";height:19%;background:linear-gradient(transparent,#88370b1a);width:100%;position:absolute;bottom:0;left:0}
+.actor{position:absolute;left:50%;bottom:3%;height:auto;width:min(100%,117%);aspect-ratio:1.2;max-height:97%;transform:translateX(-50%);object-fit:contain;object-position:center bottom;z-index:2;filter:drop-shadow(1px 7px 8px #8a3b1926)}
+.shadow{position:absolute;width:60%;height:11%;left:20%;bottom:5.5%;background:radial-gradient(ellipse,#73360a8a,transparent 68%);filter:blur(4px)}
+form{padding:clamp(45px,5.9vh,73px) clamp(37px,4.38vw,68px) clamp(39px,5.4vh,62px);align-self:center}
+.cap{gap:.58rem;color:var(--red);font-weight:600;font-size:.92rem;letter-spacing:.07em}
+.cap:before{content:"";width:21px;border-top:2px solid var(--red)}
+h1{font:700 clamp(1.86rem,3vw,2.35rem)/1.32 "Songti SC","Noto Serif CJK SC",serif;margin:9px 0 8px}
+p{margin:0;color:var(--muted)}
+.intro{font-size:1rem;line-height:1.6;margin-bottom:25px}
+label{display:block;font-size:.96rem;font-weight:600;margin:17px 0 7px}
+.field{position:relative;display:flex;align-items:center;color:#918675}
+input,button{font:inherit}
+input{font-size:1rem;width:100%;min-width:0;border:1px solid #dcd3c4;background:#fffefa;border-radius:11px;height:51px;display:block;color:var(--dark);padding:0 46px 0 45px;transition:border-color .18s,box-shadow .18s}
+input::placeholder{color:#756B61;font-size:.96rem}
+input:focus{outline:none;box-shadow:0 0 0 3px #c2382716;border-color:#bb553e}
+button{cursor:pointer;border:0;outline-offset:4px}
+button:focus-visible{outline:3px solid #166e61}button:disabled{opacity:.7;cursor:wait}
+svg{height:20px;width:20px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.75;flex:none}
+.field>svg{position:absolute;left:15px;pointer-events:none}
+.eye{position:absolute;right:3px;height:44px;width:44px;display:grid;place-items:center;background:transparent;color:#675f54;border-radius:10px}
+.eye:hover{color:var(--red);background:#f5f0e7}
+.eye[aria-pressed=false] .strike{display:none}
+.notice{font-size:.9rem;line-height:1.55;min-height:29px;padding-top:6px;color:#a12718}
+.notice:not(.bad){color:#115f52}.notice:empty{padding-top:0}.notice:empty+button{margin-top:0}
+.enter{background:linear-gradient(#c43a24,#b62d1b);color:white;border-radius:11px;height:51px;font-weight:650;font-size:1.05rem;width:100%;box-shadow:0 4px 9px #84261416}
+.enter:hover{background:#a82919}
+.info{margin:20px auto 0;color:#655f54;gap:7px;font-size:.88rem;justify-content:center;line-height:1.65}
+.info svg{width:17px;height:17px;color:var(--green)}
+footer{padding:0 0 clamp(23px,4vh,50px);color:#746857;font-size:.88rem;gap:12px}
+.footlink{gap:8px}
+.footlink svg{width:17px;height:17px}
+.sep{background:#a99a87;height:3px;width:3px;border-radius:50%;margin-inline:1px}
+[hidden]{display:none!important}
+@media(min-width:900px) and (max-width:1130px){.actor{width:113%;bottom:7%}.shadow{bottom:8%}.panel{grid-template-columns:minmax(0,1.2fr) minmax(392px,1fr)}}
+@media(max-width:899px){
+header,main,footer{width:min(91.5%,525px)}
+header{margin-top:22px}.seal img{width:38px;height:38px}.seal span{font-size:1.87rem}.scope{font-size:.87rem;letter-spacing:0}.scope:before{width:17px}
+.panel{grid-template-columns:1fr;border-radius:20px}
+main{padding:21px 0 18px}
+figure{min-height:0;height:clamp(155px,26.2vh,249px);background-size:100% 100%}
+.actor{height:99%;width:auto;max-height:100%;bottom:2.8%}
+.shadow{width:40%;left:30%;bottom:4.5%}
+form{padding:24px clamp(21px,6.7vw,45px) 23px}
+.cap{font-size:.875rem}.cap:before{width:16px}
+h1{margin:5px 0 5px;font-size:1.81rem}
+.intro{font-size:.94rem;margin-bottom:16px}
+label{margin:12px 0 5px}input,.enter{height:47px}
+.notice{min-height:24px}
+.info{margin-top:14px;font-size:.85rem}
+footer{padding:0 0 19px;font-size:.84rem;text-align:center;justify-content:center}footer .footlink{display:none}
+}
+@media(max-width:475px){.scope:before{display:none}.scope{font-size:.82rem}.seal{gap:7px}.seal img{width:33px;height:33px}.seal span{font-size:1.68rem}}
+@media(max-width:375px){.scope span{display:none}.intro,.info{font-size:.86rem}.info{gap:4px}form{padding-inline:18px}}
+@media(max-width:899px) and (max-height:710px){figure{height:135px}main{padding:12px 0}header{margin-top:12px}form{padding-block:18px}.cap{display:none}h1{font-size:1.58rem;margin:0 0 4px}label{margin-top:8px}.info{margin-top:10px}}
+@media(min-width:650px) and (max-height:530px){figure,header,footer{display:none}.panel{grid-template-columns:1fr;max-width:465px;margin:auto}form{padding:15px 33px}h1,.cap{display:none}.intro{margin-bottom:8px}label{margin-block:7px 5px}input,.enter{height:44px}.info{margin-top:10px}.notice{min-height:20px}main{padding:8px 0}}
+.actor{left:55%}
+.cub{position:absolute;left:6%;bottom:12%;width:27%;max-height:39%;object-fit:contain;filter:drop-shadow(1px 6px 4px #53231147);z-index:1}
+@media(max-width:899px){.cub{width:24%;max-height:44%;left:11%;bottom:13%}.actor{left:56%}}
+</style></head>
+<body>
+<header><div class="seal"><img src="/yingge-studio/entrance/seal.svg" width="46" height="46" alt=""><span>英歌习舞堂</span></div><div class="scope"><div>潮汕英歌舞<span>互动跟练</span></div></div></header>
+<main><div class="panel">
+<figure aria-label="企鹅小棒与小狮子在潮汕庭院中迎接你"><div class="shadow"></div><img class="cub" src="/yingge-studio/entrance/lion.webp" alt="小狮子"><img class="actor" src="/yingge-studio/entrance/xiaobang.webp" alt="企鹅小棒"></figure>
+<form id="access" method="post" autocomplete="on">
+<div class="cap">小棒与小狮子 · 跟练室登录</div>
+<h1>用户试用</h1>
+<p class="intro">请使用试用卡上的账号和密码登录。</p>
+<label for="account">试用账号</label>
+<div class="field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="4"/><path d="M4 21v-2c0-3 2.8-5 6-5h4c3.2 0 6 2 6 5v2"/></svg>
+<input id="account" type="text" required placeholder="请输入试用账号" autocapitalize="none" spellcheck="false" autocomplete="username" maxlength="48" enterkeyhint="next"></div>
+<label for="password">密码</label>
+<div class="field"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="12" rx="2.5"/><path d="M7.5 10V7a4.5 4.5 0 0 1 9 0v3M12 15v2"/></svg>
+<input id="password" type="password" required placeholder="请输入密码" autocomplete="current-password" maxlength="100" autocapitalize="none" spellcheck="false" enterkeyhint="go">
+<button type="button" class="eye" aria-label="显示密码" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12c3-5 6-7 10-7s7 2 10 7c-3 5-6 7-10 7s-7-2-10-7Z"/><circle cx="12" cy="12" r="3"/><path class="strike" d="M3 3l18 18"/></svg></button>
+</div>
+<div class="notice" role="alert" aria-live="polite"></div>
+<button type="submit" class="enter" disabled>登录并开始试用</button>
+<p class="info"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5zM8 11l3 3 5-5"/></svg>密码在本机验证，试用可不开启摄像头</p>
+<noscript>跟练需要 JavaScript，请启用后重新打开。</noscript>
+</form>
+</div></main>
+<footer><div>试用账号仅限本人使用，请在结束后退出。</div><div class="footlink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 8 3v7c0 5-4 8-8 10-4-2-8-5-8-10V5zM8 11l3 3 5-5"/></svg>本机识别<i class="sep"></i>画面不上传</div></footer>
+<script src="/yingge-studio/entrance/trial.js" defer></script>
+</body></html>
