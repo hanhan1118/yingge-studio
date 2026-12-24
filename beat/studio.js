@@ -81,7 +81,7 @@ function lines(points, guide) {
   )
 }
 function render() {
-  $('coach').src = new URL('poses/0-' + beat + '.webp?v=120', path)
+  $('coach').src = new URL('poses/0-' + beat + '.webp?v=120b', path)
   $('cue').textContent = cues[beat]
   $('beat').textContent = t('第 ' + (beat + 1) + ' 拍', 'Beat ' + (beat + 1))
   $('coach').alt = $('beat').textContent + ' · ' + cues[beat]
@@ -202,7 +202,7 @@ fetch(new URL('frames.json', path))
     data = d
     render()
     for (let i = 0; i < 8; i++)
-      new Image().src = new URL('poses/0-' + i + '.webp?v=120', path)
+      new Image().src = new URL('poses/0-' + i + '.webp?v=120b', path)
   })
   .catch(() => {
     $('notice').textContent = t(
