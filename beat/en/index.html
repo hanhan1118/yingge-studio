@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#faf6ed" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; base-uri 'none'; object-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; frame-src 'none'; form-action 'none'"
+    />
+    <title>
+      Who’s one beat late? An eight-beat challenge from Yingge Studio
+    </title>
+    <meta
+      name="description"
+      content="Watch Xiaobang open his arms. Pick the late pose and replay all eight beats of an original Chaoshan Yingge exercise. No login or camera."
+    />
+    <link
+      rel="canonical"
+      href="https://hanhan1118.github.io/yingge-studio/beat/en/"
+    />
+    <link
+      rel="alternate"
+      hreflang="zh-CN"
+      href="https://hanhan1118.github.io/yingge-studio/beat/"
+    />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://hanhan1118.github.io/yingge-studio/beat/en/"
+    />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://hanhan1118.github.io/yingge-studio/beat/en/"
+    />
+    <meta
+      property="og:title"
+      content="Who’s one beat late? An eight-beat challenge from Yingge Studio"
+    />
+    <meta
+      property="og:description"
+      content="Watch Xiaobang open his arms. Pick the late pose and replay all eight beats of an original Chaoshan Yingge exercise. No login or camera."
+    />
+    <meta property="og:site_name" content="Yingge Studio · 英歌习舞堂" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta
+      property="og:image"
+      content="https://hanhan1118.github.io/yingge-studio/beat/share-en.jpg"
+    />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="640" />
+    <meta
+      property="og:image:alt"
+      content="Watch Xiaobang open his arms. Pick the late pose and replay all eight beats of an original Chaoshan Yingge exercise. No login or camera."
+    />
+    <meta
+      property="og:url"
+      content="https://hanhan1118.github.io/yingge-studio/beat/en/"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Who’s one beat late? An eight-beat challenge from Yingge Studio"
+    />
+    <meta
+      name="twitter:description"
+      content="Watch Xiaobang open his arms. Pick the late pose and replay all eight beats of an original Chaoshan Yingge exercise. No login or camera."
+    />
+    <meta
+      name="twitter:image"
+      content="https://hanhan1118.github.io/yingge-studio/beat/share-en.jpg"
+    />
+    <link rel="icon" href="../../entrance/seal.svg" />
+    <link rel="stylesheet" href="../studio.css" />
+    <script defer src="../studio.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="mark" href="https://github.com/hanhan1118/yingge-studio"
+        ><img
+          alt=""
+          src="../../entrance/seal.svg"
+          width="39"
+          height="39"
+        />Yingge Studio</a
+      >
+      <nav>
+        <a hreflang="zh-CN" href="../">简体中文</a
+        ><a class="repo" href="https://github.com/hanhan1118/yingge-studio"
+          >GitHub <span aria-hidden="true">↗</span></a
+        >
+      </nav>
+    </header>
+    <main>
+      <div class="board">
+        <section class="stage" aria-label="Xiaobang’s pose">
+          <div class="stamp">CHAOSHAN YINGGE</div>
+          <div class="actors">
+            <img class="cub" alt="" src="../../entrance/lion.webp" /><img
+              id="coach"
+              class="coach"
+              width="420"
+              height="350"
+              src="../poses/0-4.webp"
+              alt="Xiaobang opens his arms on beat five"
+            />
+          </div>
+          <div class="caption">
+            <b id="beat">Beat 5</b><span id="cue">Open arms</span
+            ><span class="bpm">72 BPM</span>
+          </div>
+        </section>
+        <section class="task">
+          <div class="kicker">
+            <span class="dot"></span>Eight-beat challenge <i></i>No login or
+            camera
+          </div>
+          <h1 id="question">Who’s one beat late?</h1>
+          <p id="prompt">
+            On beat five, Xiaobang opens his arms. Which figure is still on beat
+            four?
+          </p>
+          <div id="cards" role="group" aria-labelledby="question">
+            <button class="choice" data-index="0" disabled>
+              <span class="key">A</span
+              ><svg viewBox="0 0 360 340" role="img" aria-label="A"></svg
+              ><span class="label">Pick A</span></button
+            ><button class="choice" data-index="1" disabled>
+              <span class="key">B</span
+              ><svg viewBox="0 0 360 340" role="img" aria-label="B"></svg
+              ><span class="label">Pick B</span>
+            </button>
+          </div>
+          <div id="after" hidden>
+            <div class="transport">
+              <button id="play">Play</button>
+              <div class="steps" aria-label="Eight-beat challenge" role="group">
+                <button data-beat="0">1</button><button data-beat="1">2</button
+                ><button data-beat="2">3</button><button data-beat="3">4</button
+                ><button data-beat="4">5</button><button data-beat="5">6</button
+                ><button data-beat="6">7</button
+                ><button data-beat="7">8</button>
+              </div>
+            </div>
+            <p class="legend">
+              <span>Solid · synthetic pose</span><span>Dashed · target</span>
+            </p>
+          </div>
+          <p aria-live="polite" id="notice"></p>
+          <div class="bar">
+            <button id="share">Copy challenge link</button
+            ><button id="again" hidden>New round</button>
+            <a
+              href="https://github.com/hanhan1118/yingge-studio/blob/main/docs/eight-beats.md"
+              >Text guide ↗</a
+            >
+          </div>
+          <noscript
+            ><p>
+              Use the text guide above or enable JavaScript to play.
+            </p></noscript
+          >
+        </section>
+      </div>
+      <section class="next">
+        <div>
+          <h2>Try the full sequence</h2>
+          <p>
+            Yingge is a group dance from Chaoshan in southern China. This solo
+            exercise comes from the first of six original lessons.
+          </p>
+        </div>
+        <div class="actions">
+          <a class="primary" href="https://github.com/hanhan1118/yingge-studio"
+            >View on GitHub ↗</a
+          ><a
+            class="download"
+            href="https://github.com/hanhan1118/yingge-studio/releases/tag/v1.1.0"
+            >Offline app · no login</a
+          >
+        </div>
+      </section>
+      <details>
+        <summary>What does the score mean?</summary>
+        <p>
+          Both poses come from the same synthetic clip. One matches the target
+          beat. The other comes from the preceding beat. Each score compares 12
+          joints to the same reference out of 100. Beat five uses zero-based
+          frames 80 and 60. This example omits the live app’s timing tolerance.
+          The scores say nothing about a person’s artistry or cultural
+          authenticity.
+        </p>
+        <a
+          href="https://github.com/hanhan1118/yingge-studio/blob/main/docs/engineering.md"
+          >Reproduce the comparison ↗</a
+        >
+      </details>
+      <footer>
+        <span>Found this useful? Star the project on GitHub to save it.</span
+        ><a href="https://hanhan1118.github.io/yingge-studio/#practice/base"
+          >Full online studio · sign-in required ↗</a
+        >
+      </footer>
+    </main>
+  </body>
+</html>

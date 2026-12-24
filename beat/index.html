@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#faf6ed" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; base-uri 'none'; object-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; frame-src 'none'; form-action 'none'"
+    />
+    <title>谁慢了一拍？英歌习舞堂 · 八拍挑战</title>
+    <meta
+      name="description"
+      content="看小棒展臂，猜哪副骨架慢了一拍。用潮汕英歌舞原创练习了解姿态比对，免登录，无需摄像头。"
+    />
+    <link
+      rel="canonical"
+      href="https://hanhan1118.github.io/yingge-studio/beat/"
+    />
+    <link
+      rel="alternate"
+      hreflang="zh-CN"
+      href="https://hanhan1118.github.io/yingge-studio/beat/"
+    />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://hanhan1118.github.io/yingge-studio/beat/en/"
+    />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://hanhan1118.github.io/yingge-studio/beat/en/"
+    />
+    <meta property="og:title" content="谁慢了一拍？英歌习舞堂 · 八拍挑战" />
+    <meta
+      property="og:description"
+      content="看小棒展臂，猜哪副骨架慢了一拍。用潮汕英歌舞原创练习了解姿态比对，免登录，无需摄像头。"
+    />
+    <meta property="og:site_name" content="Yingge Studio · 英歌习舞堂" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta
+      property="og:image"
+      content="https://hanhan1118.github.io/yingge-studio/beat/share-zh.jpg"
+    />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="640" />
+    <meta
+      property="og:image:alt"
+      content="看小棒展臂，猜哪副骨架慢了一拍。用潮汕英歌舞原创练习了解姿态比对，免登录，无需摄像头。"
+    />
+    <meta
+      property="og:url"
+      content="https://hanhan1118.github.io/yingge-studio/beat/"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="谁慢了一拍？英歌习舞堂 · 八拍挑战" />
+    <meta
+      name="twitter:description"
+      content="看小棒展臂，猜哪副骨架慢了一拍。用潮汕英歌舞原创练习了解姿态比对，免登录，无需摄像头。"
+    />
+    <meta
+      name="twitter:image"
+      content="https://hanhan1118.github.io/yingge-studio/beat/share-zh.jpg"
+    />
+    <link rel="icon" href="./../entrance/seal.svg" />
+    <link rel="stylesheet" href="./studio.css" />
+    <script defer src="./studio.js"></script>
+  </head>
+  <body>
+    <header>
+      <a
+        class="mark"
+        href="https://github.com/hanhan1118/yingge-studio/blob/main/README.zh-CN.md"
+        ><img
+          alt=""
+          src="./../entrance/seal.svg"
+          width="39"
+          height="39"
+        />英歌习舞堂</a
+      >
+      <nav>
+        <a hreflang="en" href="en/">English</a
+        ><a class="repo" href="https://github.com/hanhan1118/yingge-studio"
+          >GitHub <span aria-hidden="true">↗</span></a
+        >
+      </nav>
+    </header>
+    <main>
+      <div class="board">
+        <section class="stage" aria-label="小棒示范">
+          <div class="stamp">潮汕英歌舞</div>
+          <div class="actors">
+            <img class="cub" alt="" src="./../entrance/lion.webp" /><img
+              id="coach"
+              class="coach"
+              width="420"
+              height="350"
+              src="./poses/0-4.webp"
+              alt="小棒第五拍向两边展臂"
+            />
+          </div>
+          <div class="caption">
+            <b id="beat">第 5 拍</b><span id="cue">展臂</span
+            ><span class="bpm">72 BPM</span>
+          </div>
+        </section>
+        <section class="task">
+          <div class="kicker">
+            <span class="dot"></span>八拍挑战 <i></i>无需登录或摄像头
+          </div>
+          <h1 id="question">谁慢了一拍？</h1>
+          <p id="prompt">第五拍，小棒向两侧展臂。下面谁还停在上一拍？</p>
+          <div id="cards" role="group" aria-labelledby="question">
+            <button class="choice" data-index="0" disabled>
+              <span class="key">A</span
+              ><svg viewBox="0 0 360 340" role="img" aria-label="A"></svg
+              ><span class="label">我选A</span></button
+            ><button class="choice" data-index="1" disabled>
+              <span class="key">B</span
+              ><svg viewBox="0 0 360 340" role="img" aria-label="B"></svg
+              ><span class="label">我选B</span>
+            </button>
+          </div>
+          <div id="after" hidden>
+            <div class="transport">
+              <button id="play">播放</button>
+              <div class="steps" aria-label="八拍挑战" role="group">
+                <button data-beat="0">1</button><button data-beat="1">2</button
+                ><button data-beat="2">3</button><button data-beat="3">4</button
+                ><button data-beat="4">5</button><button data-beat="5">6</button
+                ><button data-beat="6">7</button
+                ><button data-beat="7">8</button>
+              </div>
+            </div>
+            <p class="legend">
+              <span>实线 · 合成样例</span><span>虚线 · 目标</span>
+            </p>
+          </div>
+          <p aria-live="polite" id="notice"></p>
+          <div class="bar">
+            <button id="share">复制挑战链接</button
+            ><button id="again" hidden>再猜一次</button>
+            <a
+              href="https://github.com/hanhan1118/yingge-studio/blob/main/docs/eight-beats.md"
+              >图文版 ↗</a
+            >
+          </div>
+          <noscript
+            ><p>请打开上面的图文版，或启用 JavaScript 进行互动。</p></noscript
+          >
+        </section>
+      </div>
+      <section class="next">
+        <div>
+          <h2>把八拍连起来</h2>
+          <p>
+            英歌是潮汕地区的集体舞。这里选自第一课《马步架槌》，是为单人练习编排的动作。
+          </p>
+        </div>
+        <div class="actions">
+          <a class="primary" href="https://github.com/hanhan1118/yingge-studio"
+            >看源码 · GitHub ↗</a
+          ><a
+            class="download"
+            href="https://github.com/hanhan1118/yingge-studio/releases/tag/v1.1.0"
+            >离线版 · 免账号</a
+          >
+        </div>
+      </section>
+      <details>
+        <summary>怎么看分数？</summary>
+        <p>
+          两副骨架来自同一段合成练习。A 和 B
+          中，一副与目标同拍，另一副取自前一拍。分数比较 12
+          个关节与本拍参考姿态的相似度，满分 100。第五拍使用第 80 和 60 号帧（从
+          0
+          开始）。这里没有实时跟练的时间容差。分数只解释样例，不评价真人舞艺或流派。
+        </p>
+        <a
+          href="https://github.com/hanhan1118/yingge-studio/blob/main/docs/engineering.md"
+          >复现实验 ↗</a
+        >
+      </details>
+      <footer>
+        <span>喜欢这个练习？可在 GitHub 点 Star 收藏。</span
+        ><a href="https://hanhan1118.github.io/yingge-studio/#practice/base"
+          >完整在线跟练 · 需试用卡 ↗</a
+        >
+      </footer>
+    </main>
+  </body>
+</html>
