@@ -36,4 +36,39 @@ function sheet(k: number, beat: number, quality = 0.817) {
   grid.height = 1
   return result
 }
-Object.assign(window, { draw, sheet, ready: true })
+// A relaxed pose for the model sheet only. The lesson and scoring skeletons stay unchanged.
+function views() {
+  const result = document.createElement('canvas')
+  const cell = 760
+  result.width = 5 * cell
+  result.height = 950
+  const ctx = result.getContext('2d')!
+  const neutral = poseOf({ ...greeting, low: 0, shift: 0, tilt: 0, lift: 0 }, 0, true)
+  for (const [i, angle] of [0, -Math.PI / 5, -Math.PI / 2, Math.PI, 0].entries()) {
+    const profile = i === 2
+    for (const side of ['L', 'R'] as const) {
+      const k = side === 'L' ? -1 : 1
+      neutral.m[side] = [-60, -65, profile ? 74 : 28, 0.08]
+      neutral.p[`e${side}`] = [0.363 * k, 0.84, profile ? 0.155 : 0.075]
+      neutral.p[`w${side}`] = [0.477 * k, profile ? 0.754 : 0.63, profile ? 0.365 + 0.05 * k : 0.15]
+      neutral.p[`a${side}`] = [k * 0.207, 0.096, 0.045 * k]
+      neutral.p[`k${side}`] = [k * 0.205, 0.384, 0.042]
+    }
+    stage.draw(neutral, 0, angle)
+    const width = size * (i === 4 ? 0.492 : 0.721)
+    const height = width * 1.25
+    ctx.drawImage(
+      canvas,
+      (canvas.width - width) / 2,
+      size * (i === 4 ? 0.012 : 0.041),
+      width,
+      height,
+      cell * i,
+      0,
+      cell,
+      950,
+    )
+  }
+  return result.toDataURL('image/webp', 0.96).split(',')[1]
+}
+Object.assign(window, { draw, sheet, views, ready: true })

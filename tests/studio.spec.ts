@@ -116,6 +116,10 @@ test('the lion keeps time in front view and yields to skeleton and 3D controls',
   await expect(page.locator('.xiaobang canvas').last()).toBeVisible()
   await page.getByRole('button', { name: '左侧看示范' }).click()
   await expect(page.getByLabel('左右旋转视角')).toHaveValue('-0.85')
+  await page.getByRole('button', { name: '从背面看示范' }).click()
+  await expect(page.getByLabel('左右旋转视角')).toHaveValue('3.14')
+  await page.getByRole('button', { name: '回正', exact: true }).click()
+  await expect(page.getByLabel('左右旋转视角')).toHaveValue('0')
   await expect(cub).toHaveCount(0)
   await page.getByRole('button', { name: '旋转 3D 视角' }).click()
   await expect(cub).toBeVisible()
@@ -127,4 +131,25 @@ test('the lion keeps time in front view and yields to skeleton and 3D controls',
   await page.emulateMedia({ reducedMotion: 'reduce' })
   await expect(cub).toHaveCSS('background-position', /^0(px|%) 0(px|%)$/)
   expect(await page.evaluate(() => window.cameraCalls.length)).toBe(0)
+})
+
+test('the guide presents five distinct views of the dancer', async ({ page }) => {
+  await page.goto('/')
+  await page.getByRole('button', { name: '使用指南' }).click()
+  await page.getByText('认识小棒 · 五视图', { exact: true }).click()
+  const section = page.locator('.xb-showcase')
+  for (const label of ['正面', '斜侧', '侧面', '背面', '特写']) {
+    const button = section.getByRole('button', { name: label, exact: true })
+    await button.click()
+    await expect(button).toHaveAttribute('aria-pressed', 'true')
+    await expect(section.getByRole('img', { name: '小棒 · ' + label })).toBeVisible()
+  }
+  expect(
+    await page.evaluate(async () => {
+      const view = new Image()
+      view.src = '/xiaobang/views.webp'
+      await view.decode()
+      return [view.naturalWidth, view.naturalHeight]
+    }),
+  ).toEqual([3800, 950])
 })

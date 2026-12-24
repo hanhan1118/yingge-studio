@@ -1,3 +1,4 @@
+import { Portrait } from '../avatar/Portrait'
 import { ArrowRight, Check, ChevronRight, FileVideo2, Play, RotateCcw } from 'lucide-react'
 import { External, Footage } from '../heritage/Heritage'
 import { law, reference, strands, themes } from '../heritage/origins'
@@ -67,12 +68,13 @@ function Help({ modal, go }: LibraryProps) {
   return (
     <div className="guide-modal">
       <div className="safety">
-        <img src="/xiaobang/cover0.webp" alt="" />
+        <img src="/xiaobang/welcome.webp" alt="" />
         <span>
           <strong>先空手试一遍</strong>
           留出伸展双臂和侧移的空间。避免硬槌、跳跃和深蹲，疼痛或不适时立刻停下。
         </span>
       </div>
+      <Portrait />
       {[
         ['站到镜头中央', '正面朝向摄像头，手机或电脑放稳，双手举起时仍能看到脚。光线从前方照来。'],
         [
@@ -155,7 +157,7 @@ function Privacy() {
       </p>
       <h3>原创课与授权片分开</h3>
       <p>
-        企鹅小棒与小狮子根据参考形象进行三维建模。小棒示范入门动作，小狮子提示节拍。课程使用原创合成鼓点与生成式插画。课名和节拍为入门教学设计，不代表任何队伍的完整套路。样例人物为三维合成人物。课内不使用原课画面、录音或第三方肖像。
+        英歌少年小棒与小狮子根据参考形象进行三维建模。小棒示范入门动作，小狮子提示节拍。课程使用原创合成鼓点与生成式插画。课名和节拍为入门教学设计，不代表任何队伍的完整套路。样例人物为三维合成人物。课内不使用原课画面、录音或第三方肖像。
       </p>
       <p>
         换成骨架或吉祥物并不自动解决编舞、视听作品、表演者、肖像或个人信息等权利问题。只导入你有权使用和分析的文件。公开发布、训练模型、改编或商业使用须另外核实许可范围。

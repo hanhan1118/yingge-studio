@@ -207,7 +207,7 @@ export function Avatar({
           }}
         />
       )}
-      <div className="xiaobang" aria-label="企鹅小棒示范" role="img">
+      <div className="xiaobang" aria-label="英歌少年小棒示范" role="img">
         {!hasGL && (cover || fallback || !hasImg) && (
           <img
             alt=""
@@ -238,14 +238,17 @@ export function Angle({ yaw, setYaw }: { yaw: number; setYaw: (y: number) => voi
       <input
         aria-label="左右旋转视角"
         type="range"
-        min="-1.24"
-        max="1.24"
+        min="-3.14"
+        max="3.14"
         value={yaw}
         step=".01"
-        onChange={(e) => setYaw(clamp(+e.target.value, -1.24, 1.24))}
+        onChange={(e) => setYaw(clamp(+e.target.value, -3.14, 3.14))}
       />
       <button onClick={() => setYaw(0.85)} aria-label="右侧看示范">
         右侧
+      </button>
+      <button onClick={() => setYaw(3.14)} aria-label="从背面看示范">
+        背面
       </button>
       <button className="recenter" onClick={() => setYaw(0)}>
         回正

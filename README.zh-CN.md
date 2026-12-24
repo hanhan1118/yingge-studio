@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://hanhan1118.github.io/yingge-studio/beat/"><img src="docs/yingge-studio.jpg" width="100%" alt="英歌习舞堂 · Yingge Studio" /></a>
-  <p><a href="README.md">English</a> · <strong>简体中文</strong> · <a href="docs/controls.md">操作指南</a> · <a href="docs/engineering.md">识别原理</a> · <a href="https://github.com/hanhan1118/yingge-studio/releases/tag/v1.1.0">v1.1.0</a></p>
+  <p><a href="README.md">English</a> · <strong>简体中文</strong> · <a href="docs/controls.md">操作指南</a> · <a href="docs/engineering.md">识别原理</a> · <a href="https://github.com/hanhan1118/yingge-studio/releases/tag/v1.2.0">v1.2.0</a></p>
 </div>
 
 <a href="https://hanhan1118.github.io/yingge-studio/#practice/swing"><img align="right" width="123" height="123" src="docs/trial-qr.png" alt="扫码登录，进入左右摆槌课程" /></a>
@@ -15,9 +15,15 @@
 
 ## 看得见的错拍
 
-看右侧练习者的手腕。前半段，绿色关节跟着小棒同步移动。后半段，练习者慢了一拍，金色参考线已经展开，双手还停在身前。
+看右侧练习者的手腕。前半段，绿色关节跟着小棒同步移动。后半段，样例与小棒错开一拍，绿色手腕和金色参考线之间出现了明显的距离。
 
-![小棒展臂时，合成练习者慢了一拍，手腕与金色参考线分离](docs/demo.gif)
+![样例与小棒错开一拍时，绿色手腕与金色参考线分离](docs/demo.gif)
+
+## 认识小棒
+
+![小棒的正面、斜侧、侧面、背面与面部特写](docs/xiaobang-views.jpg)
+
+在 **使用指南 → 认识小棒 · 五视图** 中查看红巾、绿珠额饰、云纹绣衣与一对木槌。跟练时点 **旋转 3D 视角 → 背面**，可以从身后观察手臂和脚步。点 **回正** 返回正面。
 
 ## 快速上手
 

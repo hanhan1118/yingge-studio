@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://hanhan1118.github.io/yingge-studio/beat/en/"><img src="docs/yingge-studio.jpg" width="100%" alt="Yingge Studio · 英歌习舞堂" /></a>
-  <p><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="docs/controls.md">Controls</a> · <a href="docs/engineering.md">Scoring</a> · <a href="https://github.com/hanhan1118/yingge-studio/releases/tag/v1.1.0">v1.1.0</a></p>
+  <p><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="docs/controls.md">Controls</a> · <a href="docs/engineering.md">Scoring</a> · <a href="https://github.com/hanhan1118/yingge-studio/releases/tag/v1.2.0">v1.2.0</a></p>
 </div>
 
 <a href="https://hanhan1118.github.io/yingge-studio/#practice/swing"><img align="right" width="123" height="123" src="docs/trial-qr.png" alt="Scan to sign in and practice the alternating arm swing" /></a>
@@ -13,11 +13,17 @@
 
 **No account needed** · [Try eight beats](docs/eight-beats.md) · [Download offline](https://github.com/hanhan1118/yingge-studio/releases/latest/download/yingge-studio-offline.zip) · [Run from source](#run-from-source)
 
-## What does one beat late look like?
+## What does one beat apart look like?
 
-Watch the wrists on the right. At first the green joints move with Xiaobang. When the synthetic learner falls one beat behind, the gold guide opens its arms while the learner’s hands are still together.
+Watch the wrists on the right. At first the green joints move with Xiaobang. Halfway through, the sample shifts by one beat. Look for the gap between the green wrists and the dashed gold guide.
 
-![Xiaobang opens both arms. The synthetic learner falls one beat behind the gold wrist guides.](docs/demo.gif)
+![In the second half, the sample’s wrists separate from the gold guide by one beat.](docs/demo.gif)
+
+## Meet Xiaobang
+
+![Xiaobang in a red headscarf, with wooden mallets, from five angles](docs/xiaobang-views.jpg)
+
+Open **使用指南 → 认识小棒 · 五视图** to inspect the green gem on the gold headband, embroidered jacket and scarf knot. In the practice room, use **旋转 3D 视角 → 背面** to follow the same movement from behind. Choose **回正** to face the coach again.
 
 ## Quick start
 

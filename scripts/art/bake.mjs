@@ -38,6 +38,7 @@ try {
   }
   if (mode === 'still' || mode === 'all') {
     let p = await stage(1120)
+    await save(p, out + '/views', [], 'views')
     for (const [i, pose] of [
       [-1, 0, 0],
       [1, 0, -0.24],
