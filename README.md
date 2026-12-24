@@ -1,11 +1,13 @@
 <div align="center">
-  <a href="https://hanhan1118.github.io/yingge-studio/"><img src="docs/yingge-studio.jpg" width="100%" alt="Yingge Studio · 英歌习舞堂" /></a>
+  <a href="https://hanhan1118.github.io/yingge-studio/beat/en/"><img src="docs/yingge-studio.jpg" width="100%" alt="Yingge Studio · 英歌习舞堂" /></a>
   <p><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="docs/controls.md">Controls</a> · <a href="docs/engineering.md">Scoring</a> · <a href="https://github.com/hanhan1118/yingge-studio/releases/tag/v1.1.0">v1.1.0</a></p>
 </div>
 
 <a href="https://hanhan1118.github.io/yingge-studio/#practice/swing"><img align="right" width="123" height="123" src="docs/trial-qr.png" alt="Scan to sign in and practice the alternating arm swing" /></a>
 
 **Learn Chaoshan Yingge dance** with a 3D coach. Try six lessons with on-device feedback on 12 joints, or follow the sample without a camera.
+
+**[Who’s one beat late? Play the eight-beat challenge](https://hanhan1118.github.io/yingge-studio/beat/en/)** · Watch the wrists and pick A or B. No login or camera needed.
 
 **[Online practice](https://hanhan1118.github.io/yingge-studio/)** · Scan or click to sign in with a trial card.<br>[hanhan1118.github.io/yingge-studio/](https://hanhan1118.github.io/yingge-studio/)
 

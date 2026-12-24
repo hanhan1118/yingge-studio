@@ -54,6 +54,25 @@ Values are mean **similarity points out of 100**. Each reference and synthetic c
 
 执行 `npm run replay` 可复算此表。脚本先核对六段视频的文件摘要，再将保存的 1,204 帧合成观测分别与同步和提前一拍的参考动作比较。两组使用相同权重，关闭时间搜索。数值为百分制平均相似度。由于示范和练习视频共用同一套编排，同步值天然较高。这组结果只检查软件能否区分错拍，不能解读为识别准确率、真人学习效果或传承人认可。浏览器测试会另行运行样例推理。模型更换后应重新采集观测。
 
+### A single beat · 单拍对照
+
+[Try the challenge](https://hanhan1118.github.io/yingge-studio/beat/en/) · [八拍挑战](https://hanhan1118.github.io/yingge-studio/beat/) · [Page source](https://github.com/hanhan1118/yingge-studio/tree/gh-pages/beat)
+
+How much does a one-beat delay change the pose? The [exporter](../scripts/beat-frames.mjs) holds each target fixed and compares two observations from the same synthetic clip. Beat 3 barely changes the score. On beat 5 the wrists move apart and the difference is much larger. These snapshots have no timing tolerance. The table above averages all frames.
+
+固定同一个目标动作，用同一段合成录像的当拍帧和前一拍帧分别比对。第三拍的前后姿态相近，到了第五拍，手腕展开，错一拍才更容易看出来。下表按单帧计算，帧号从 0 开始，不做时间补偿。上表是整段均值。
+
+| Target / 目标 | Frames / 帧号 | On beat / 同步 | Late / 慢一拍 |
+| ------------- | ------------- | -------------: | ------------: |
+| 3             | 40, 20        |         100.00 |         99.32 |
+| 5             | 80, 60        |          99.38 |         53.32 |
+
+Run from the repository root with Node.js 24 to regenerate the preview data. 用 Node.js 24 在仓库根目录复算预览数据。
+
+```sh
+node --experimental-strip-types scripts/beat-frames.mjs > frames.json
+```
+
 ## Local testing and hosting · 本机测试与部署
 
 ```sh

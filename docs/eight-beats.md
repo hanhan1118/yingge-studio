@@ -4,6 +4,8 @@
 
 [English](../README.md) · [中文](../README.zh-CN.md) · [Trial login · 在线跟练](https://hanhan1118.github.io/yingge-studio/#practice/base) · [Get the offline app · 下载离线版](https://github.com/hanhan1118/yingge-studio/releases/tag/v1.1.0)
 
+**[Play the eight-beat challenge](https://hanhan1118.github.io/yingge-studio/beat/en/) · [谁慢了一拍？来试试](https://hanhan1118.github.io/yingge-studio/beat/)**
+
 **No install, camera or sign-in needed.** Follow Xiaobang from left to right. Count out loud at a comfortable pace. Keep your hands empty, give yourself room and stop if anything hurts.
 
 **无需安装、摄像头或登录。** 跟着小棒从左往右看，按舒服的速度数拍。注意周边空间，空手小幅练习，感到不适请停止。

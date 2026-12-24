@@ -1,11 +1,13 @@
 <div align="center">
-  <a href="https://hanhan1118.github.io/yingge-studio/"><img src="docs/yingge-studio.jpg" width="100%" alt="英歌习舞堂 · Yingge Studio" /></a>
+  <a href="https://hanhan1118.github.io/yingge-studio/beat/"><img src="docs/yingge-studio.jpg" width="100%" alt="英歌习舞堂 · Yingge Studio" /></a>
   <p><a href="README.md">English</a> · <strong>简体中文</strong> · <a href="docs/controls.md">操作指南</a> · <a href="docs/engineering.md">识别原理</a> · <a href="https://github.com/hanhan1118/yingge-studio/releases/tag/v1.1.0">v1.1.0</a></p>
 </div>
 
 <a href="https://hanhan1118.github.io/yingge-studio/#practice/swing"><img align="right" width="123" height="123" src="docs/trial-qr.png" alt="扫码登录，进入左右摆槌课程" /></a>
 
 **跟小棒学潮汕英歌舞**，看小狮子点头数拍。六节课都能先用样例体验。开启摄像头后，浏览器在本机比对 12 个关节。
+
+**[谁慢了一拍？点这里玩八拍挑战](https://hanhan1118.github.io/yingge-studio/beat/)**　看小棒的手腕，选 A 或 B。无需登录或摄像头。
 
 **[在线跟练](https://hanhan1118.github.io/yingge-studio/)**　扫码或点击网址，凭试用卡登录。<br>[hanhan1118.github.io/yingge-studio/](https://hanhan1118.github.io/yingge-studio/)
 
